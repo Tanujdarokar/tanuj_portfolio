@@ -1,74 +1,54 @@
 # Tanuj Darokar - Portfolio
 
-Welcome to my personal portfolio repository! This project showcases my skills, experience, and projects as a Flutter and MERN Stack Developer.
+A personal portfolio website for Tanuj Darokar, showcasing software engineering work, full-stack and mobile product projects, and publicly hosted web platforms.
 
-## üöÄ About Me
+## About Me
 
-I am a final-year Computer Science student at Parul University, Vadodara, and a passionate Full-Stack & Flutter Developer. I have hands-on experience building cross-platform mobile applications, full-stack web applications, and a strong foundation in Dart, JavaScript, Firebase, Node.js, and SQL/NoSQL databases.
+I am a final-year Computer Science student at Parul University, Vadodara, and a software developer focused on building full-stack, AI, and mobile-first products.
 
-- üéì **B.Tech in Computer Science** - Parul University (Expected June 2027)
-- üì± **3+ Cross-platform mobile applications built**
-- üíª **2+ Responsive full-stack web applications built**
-- üß† **300+ DSA problems solved**
-- üõ†Ô∏è **Focused on building scalable, high-performance, and user-focused solutions**
+## Tech Stack
 
-## üõ†Ô∏è Tech Stack
+- Dart
+- Flutter
+- JavaScript
+- HTML
+- CSS
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Firebase
+- REST APIs
+- Git and GitHub
 
-- **Programming Languages:** Dart, C++, JavaScript, HTML, CSS
-- **Frameworks & Tools:** Flutter, React, Node.js, Express.js, MongoDB, Firebase, REST APIs, Provider, Riverpod, Git, Android Studio
-- **Core Competencies:** Data Structures & Algorithms (DSA), OOP, API Integration, Authentication, MVC Architecture, Responsive Design
+## Portfolio Structure
 
-## üìÇ Featured Projects
+This portfolio site now uses a separate file structure:
 
-### [Hospital Management System](https://github.com/Tanujdarokar/tanuj_portfolio)
-*   Built a full-stack web application designed to streamline patient records, administrative operations, and automated appointment scheduling.
-*   Established a secure, modular backend architecture for data handling and optimized MongoDB indexing for lightning-fast database queries.
-*   **Tech Stack:** React, Node.js, Express.js, MongoDB
+- `index.html` for the page markup and project sections
+- `styles.css` for all visual styling and layout design
+- `script.js` for the interactive animations, project card behavior, and responsive navigation
 
-### [Hotel Booking Website](https://github.com/Tanujdarokar/tanuj_portfolio)
-*   Developed a responsive hotel booking platform with hotel listing and booking functionality.
-*   Created user-friendly interfaces and integrated backend APIs for booking management.
-*   Improved application responsiveness and UI performance.
-*   **Tech Stack:** React.js, Node.js, Express.js, MongoDB
+## Featured Projects
 
-### [AI Study Assistance App](https://github.com/Tanujdarokar/tanuj_portfolio)
-*   Built an AI-powered study companion used by 50+ students.
-*   Integrated external REST APIs for dynamic study recommendations and task management features.
-*   Designed a fully responsive UI for a seamless mobile experience.
-*   **Tech Stack:** Flutter, Dart, REST APIs
+- Women SOS ó safety and emergency alert platform
+- Talent Match AI ó AI-based recruitment and job matching platform
+- Skill Bridge AI ó AI-powered career and learning platform
+- Hospital Management System ó healthcare and appointments platform
+- Hotel Booking System ó hotel listing and room booking platform
+- AI Study Assistant ó study support and AI learning assistant
+- Hostinng APK Hub ó personal APK hosting platform
+- Smart Management Web ó hosted dashboard and management web project
 
-### [Women SOS - Safety Application](https://github.com/Tanujdarokar/tanuj_portfolio)
-*   Developed a real-time emergency app with SOS response under 10 seconds.
-*   Implemented live location sharing and instant SOS alerts.
-*   Integrated OpenStreetMap API for location tracking and MongoDB for data storage.
-*   **Tech Stack:** Flutter, Node.js, OpenStreetMap API, MongoDB
+## Hosted Website Section
 
-### [E-Commerce Mobile Application](https://github.com/Tanujdarokar/tanuj_portfolio)
-*   Created an e-commerce app managing 20+ products with 25% faster load times.
-*   Implemented product listing, cart management, and dynamic data synchronization.
-*   **Tech Stack:** Flutter, REST APIs, Provider State Management
+The portfolio now includes a hosted website section that showcases visible public links:
 
-## ‚ú® Portfolio Redesign & Visual Features
+- Hostinng APK Hub: https://tanujdarokar.github.io/hostinng__web_app/
+- Smart Management Web: https://tanujdarokar.github.io/smart_management_web/
 
-This portfolio website has been fully redesigned into a state-of-the-art interactive experience:
-- **Modern Dark-Mode Canvas:** A deep slate-black background featuring smooth, glowing backdrop blurs.
-- **Glassmorphic UI Elements:** Navigation bars, card components, and input forms are styled as translucent sheets with fine borders and backdrop filter blurs.
-- **Animated Background Blobs:** Floating neon gradient circular shapes that float in the background and interactive parallax shifting tied to mouse movements.
-- **Typewriter Title Subheader:** A custom script loops through key stack profiles in the hero landing text with typewriter keyframe blinking selectors.
-- **Micro-interactions & Speed:** GPU-accelerated transition translations (60fps) and asynchronously handled viewport link highlighting using native `IntersectionObserver`.
+## Contact
 
-## üèÜ Achievements & Certifications
-
-- **Prompt Wars Hackathon:** Participated in an on-site hackathon at Google Office, Gurugram.
-- **Flutter Development Certification:** Google (October 2025).
-- **Software Engineering Virtual Experience:** J.P. Morgan (October 2025).
-
-## üì¨ Get in Touch
-
-- **Email:** [tanujdarokar777@gmail.com](mailto:tanujdarokar777@gmail.com)
-- **LinkedIn:** [Tanuj Darokar](https://www.linkedin.com/in/tanuj-darokar-626292288)
-- **GitHub:** [@tanujdarokar](https://github.com/tanujdarokar)
-
----
-
-Built with ‚ù§Ô∏è by Tanuj Darokar
+- Email: tanujdarokar777@gmail.com
+- LinkedIn: https://www.linkedin.com/in/tanuj-darokar
+- GitHub: https://github.com/tanujdarokar
