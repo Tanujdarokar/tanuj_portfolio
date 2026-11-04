@@ -1,479 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tanuj Darokar — Software Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanuj Darokar — Software Engineer</title>
+<meta name="description" content="Tanuj Darokar, Flutter and full-stack developer (React, Node.js, Express, MongoDB). Open to fresher SDE roles.">
+<meta property="og:title" content="Tanuj Darokar — Software Engineer">
+<meta property="og:description" content="Flutter and full-stack developer building real-time, AI-powered products.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-  <div id="progress"></div>
+<div id="progress" aria-hidden="true"></div>
 
-  <nav>
-    <div class="nav-inner">
-      <a href="#top" class="brand"><span class="dot"></span>tanuj.darokar</a>
-      <div class="nav-links">
-        <a href="#stack">Stack</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <a class="nav-cta" href="mailto:tanujdarokar777@gmail.com">Say hello</a>
+<nav class="wrap">
+  <a href="#top" class="brand"><span class="dot"></span>tanuj.darokar</a>
+  <div class="nav-links">
+    <a href="#stack">Stack</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a class="nav-cta lift" href="mailto:tanujdarokar777@gmail.com">Say hello</a>
+</nav>
+
+<main>
+<!-- HERO -->
+<header id="top" class="hero wrap">
+  <div class="hero-copy">
+    <div class="eyebrow"><span class="dot"></span>Open to fresher SDE / Flutter roles</div>
+    <h1>I build the <span>full stack</span>, from the screen to the database.</h1>
+    <div class="role">Tanuj Darokar · Flutter · React · Node.js · Express · MongoDB</div>
+    <p class="desc">Final-year Computer Science student who ships working products instead of tutorials: a real-time safety app, three AI-powered builds and a hospital management system, backed by 350+ DSA problems solved in C++.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary lift" href="#projects">View projects →</a>
+      <a class="btn btn-ghost lift" href="#contact">Get in touch</a>
     </div>
-  </nav>
+    <div class="stat-row">
+      <div class="stat"><b>350+</b><span>DSA problems in C++</span></div>
+      <div class="stat"><b>5</b><span>Flagship products</span></div>
+      <div class="stat"><b>3</b><span>AI-powered builds</span></div>
+      <div class="stat"><b>2027</b><span>B.Tech graduate</span></div>
+    </div>
+  </div>
 
-  <main id="top">
+  <div class="hero-photo">
+    <div class="photo-frame">
+      <img src="assets/professional_photo.jpeg" alt="Portrait of Tanuj Darokar in a black suit and tie" width="1086" height="1448">
+    </div>
+    <div class="photo-card">
+      <div><strong>Tanuj Darokar</strong><small>Pandhurna, M.P. · open to relocation</small></div>
+      <div class="uni"><i></i>Parul University</div>
+    </div>
+  </div>
+</header>
 
-    <!-- HERO -->
-    <section class="hero wrap">
-      <div class="hero-grid">
-        <div>
-          <div class="eyebrow load-item d1"><span class="dot"></span>OPEN TO FRESHER SDE / FLUTTER ROLES</div>
-          <h1 class="load-item d2">Tanuj Darokar builds the <span>full stack</span>, front door to database.</h1>
-          <div class="role load-item d3">Software Engineer — Flutter · React · Node.js · Express.js · MongoDB</div>
-          <p class="desc load-item d3">Final-year CS student who ships working products instead of tutorials — a
-            real-time safety app, two AI platforms, and a hospital management system — backed by 350+ solved DSA
-            problems in C++.</p>
-          <div class="hero-ctas load-item d4">
-            <a class="btn btn-primary magnetic" href="#projects">View projects →</a>
-            <a class="btn btn-ghost magnetic" href="#contact">Get resume</a>
-          </div>
-          <div class="stat-row load-item d5">
-            <div class="stat"><b data-count="13" data-suffix="+">0</b><span>Apps shipped</span></div>
-            <div class="stat"><b data-count="350" data-suffix="+">0</b><span>DSA problems</span></div>
-            <div class="stat"><b data-count="2" data-suffix="">0</b><span>AI platforms built</span></div>
-            <div class="stat"><b>7th</b><span>Semester, B.Tech CSE</span></div>
-          </div>
-        </div>
+<!-- SYSTEM BAND -->
+<section class="band">
+  <div class="band-inner wrap">
+    <div class="section-head">
+      <span class="tag">system_overview</span>
+      <h2 class="h2">Every project has the same shape.</h2>
+      <p class="lead">A client on top, an API in the middle, data underneath, and an AI layer where it earns its place. Here is how I wire each layer.</p>
+    </div>
+    <div class="layers">
+      <div class="layer reveal"><div class="layer-line"><i></i><b></b></div><span class="idx">01 · CLIENT</span><h3>Flutter and React</h3><p>iOS, Android and responsive web, with Provider, Riverpod or Context for state.</p></div>
+      <div class="layer reveal"><div class="layer-line"><i></i><b></b></div><span class="idx">02 · API</span><h3>Node and Express</h3><p>REST endpoints, JWT auth and role-based access in a modular backend.</p></div>
+      <div class="layer reveal"><div class="layer-line"><i></i><b></b></div><span class="idx">03 · DATA</span><h3>MongoDB and Firebase</h3><p>Schema design, indexed queries, Auth and Firestore.</p></div>
+      <div class="layer reveal"><div class="layer-line"><i></i><b></b></div><span class="idx">04 · AI</span><h3>Gemini, Groq and NLP</h3><p>Resume analysis, chat assistants and semantic matching with Sentence Transformers.</p></div>
+    </div>
+  </div>
+</section>
 
-        <div class="diagram-frame load-item d6">
-          <div class="frame-label">
-            <span>system_overview.svg</span>
-            <div class="lights"><span></span><span></span><span></span></div>
-          </div>
-          <svg id="arch-svg" viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg">
-            <!-- Client layer -->
-            <rect class="node-box delay-1" x="20" y="20" width="120" height="46" rx="6" />
-            <text class="node-label delay-1" x="34" y="42">Flutter App</text>
-            <text class="node-sub delay-2" x="34" y="56">iOS · Android</text>
+<!-- STACK -->
+<section id="stack" class="section wrap">
+  <div class="section-head reveal">
+    <span class="tag">Technical stack</span>
+    <h2 class="h2">Built layer by layer</h2>
+  </div>
+  <div class="stack reveal">
+    <div class="stack-layer"><div class="layer-meta"><span class="idx">01 · CLIENT</span><h3>Languages and UI</h3></div>
+      <div class="layer-items"><span class="pill">Dart</span><span class="pill">JavaScript</span><span class="pill">C++</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Flutter</span><span class="pill">React.js</span><span class="pill">Bootstrap</span></div></div>
+    <div class="stack-layer"><div class="layer-meta"><span class="idx">02 · STATE</span><h3>Architecture</h3></div>
+      <div class="layer-items"><span class="pill">Provider</span><span class="pill">Riverpod</span><span class="pill">Redux / Context API</span><span class="pill">MVC Architecture</span><span class="pill">setState</span></div></div>
+    <div class="stack-layer"><div class="layer-meta"><span class="idx">03 · SERVER</span><h3>APIs and logic</h3></div>
+      <div class="layer-items"><span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">REST API design</span><span class="pill">JWT auth</span><span class="pill">Python</span></div></div>
+    <div class="stack-layer"><div class="layer-meta"><span class="idx">04 · DATA</span><h3>Storage</h3></div>
+      <div class="layer-items"><span class="pill">MongoDB</span><span class="pill">Firebase Firestore</span><span class="pill">Schema design</span></div></div>
+    <div class="stack-layer"><div class="layer-meta"><span class="idx">05 · TOOLING</span><h3>Workflow</h3></div>
+      <div class="layer-items"><span class="pill">Git and GitHub</span><span class="pill">VS Code</span><span class="pill">Android Studio</span><span class="pill">Postman</span><span class="pill">Agile / SDLC</span></div></div>
+  </div>
+</section>
 
-            <rect class="node-box delay-2" x="160" y="20" width="120" height="46" rx="6" />
-            <text class="node-label delay-3" x="174" y="42">React Web</text>
-            <text class="node-sub delay-4" x="174" y="56">Responsive UI</text>
+<!-- PROJECTS -->
+<section id="projects" class="section wrap">
+  <div class="section-head reveal">
+    <span class="tag">Selected work</span>
+    <h2 class="h2">Five products, end to end</h2>
+    <p>Each one designed, built and deployed by me, from the database schema to the screen a user actually taps.</p>
+  </div>
 
-            <!-- REST API -->
-            <rect class="node-box delay-3" x="90" y="122" width="150" height="46" rx="6" />
-            <text class="node-label delay-5" x="104" y="144">REST API</text>
-            <text class="node-sub delay-6" x="104" y="158">Node.js · Express.js · JWT</text>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button class="filter" data-filter="all" aria-pressed="true">All <span></span></button>
+    <button class="filter" data-filter="mobile" aria-pressed="false">Mobile <span></span></button>
+    <button class="filter" data-filter="ai" aria-pressed="false">AI <span></span></button>
+    <button class="filter" data-filter="fullstack" aria-pressed="false">Full-stack <span></span></button>
+  </div>
 
-            <!-- Data layer -->
-            <rect class="node-box delay-4" x="30" y="224" width="120" height="46" rx="6" />
-            <text class="node-label delay-7" x="44" y="246">MongoDB</text>
-            <text class="node-sub delay-8" x="44" y="260">Schema design</text>
+  <div class="projects-grid">
+    <article class="proj-card" data-cat="mobile">
+      <div class="proj-top"><span class="proj-num">01</span><span class="chip">SAFETY</span></div>
+      <h3>Women SOS</h3>
+      <ul class="proj-list">
+        <li>Real-time emergency alert system dispatching SOS to trusted contacts in under 10 seconds.</li>
+        <li>Live location tracking with continuous sync over custom REST APIs.</li>
+        <li>Secure auth and background push notifications for silent alerts.</li>
+      </ul>
+      <div class="proj-stack"><span>Flutter</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>OpenStreetMap API</span></div>
+      <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </article>
 
-            <rect class="node-box delay-5" x="180" y="224" width="120" height="46" rx="6" />
-            <text class="node-label delay-8" x="194" y="246">Firebase</text>
-            <text class="node-sub delay-9" x="194" y="260">Auth · Firestore</text>
+    <article class="proj-card" data-cat="ai">
+      <div class="proj-top"><span class="proj-num">02</span><span class="chip">AI PLATFORM</span></div>
+      <h3>Talent Match AI</h3>
+      <ul class="proj-list">
+        <li>AI recruitment platform for resume screening, candidate ranking and job matching.</li>
+        <li>Semantic search via Sentence Transformers to improve match accuracy.</li>
+        <li>Recruiter dashboard secured with JWT-based authentication.</li>
+      </ul>
+      <div class="proj-stack"><span>Flutter</span><span>Node.js</span><span>Python</span><span>MongoDB</span><span>JWT</span></div>
+      <a class="proj-link" href="https://github.com/tanujdarokar/talentmatchai" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </article>
 
-            <!-- external -->
-            <rect class="node-box delay-6" x="320" y="122" width="120" height="46" rx="6" />
-            <text class="node-label delay-10" x="334" y="144">AI / ML</text>
-            <text class="node-sub delay-10" x="334" y="158">Gemini · Groq · NLP</text>
+    <article class="proj-card" data-cat="ai">
+      <div class="proj-top"><span class="proj-num">03</span><span class="chip">AI PLATFORM</span></div>
+      <h3>Skill Bridge AI</h3>
+      <ul class="proj-list">
+        <li>Career-development platform for skill assessment and personalized learning paths.</li>
+        <li>Resume analysis, AI chatbot and interview-prep tools powered by the Gemini API.</li>
+      </ul>
+      <div class="proj-stack"><span>Flutter</span><span>Express</span><span>MongoDB</span><span>Gemini API</span></div>
+      <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </article>
 
-            <!-- connections -->
-            <path class="flow-line" d="M80,66 L165,122" />
-            <path class="flow-line" d="M220,66 L165,122" />
-            <path class="flow-line teal" d="M165,168 L90,224" />
-            <path class="flow-line teal" d="M165,168 L240,224" />
-            <path class="flow-line" d="M240,145 L320,145" />
+    <article class="proj-card" data-cat="fullstack">
+      <div class="proj-top"><span class="proj-num">04</span><span class="chip">FULL-STACK</span></div>
+      <h3>Hospital Management System</h3>
+      <ul class="proj-list">
+        <li>Patient registration, doctor management and appointment scheduling in one system.</li>
+        <li>Role-based access control across a modular REST API backend.</li>
+        <li>Indexed MongoDB queries to cut latency on high-volume lookups.</li>
+      </ul>
+      <div class="proj-stack"><span>React.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+      <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </article>
 
-            <circle class="ping" cx="165" cy="122" r="3.5" />
-            <circle class="ping" cx="165" cy="168" r="3.5" />
-          </svg>
-        </div>
+    <article class="proj-card" data-cat="fullstack">
+      <div class="proj-top"><span class="proj-num">05</span><span class="chip">FULL-STACK</span></div>
+      <h3>Hotel Booking System</h3>
+      <ul class="proj-list">
+        <li>Real-time room availability, search filters and payment integration.</li>
+        <li>Admin dashboard for managing hotels, bookings and reservation history at scale.</li>
+      </ul>
+      <div class="proj-stack"><span>React.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span></div>
+      <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </article>
+
+    <article class="proj-card" data-cat="ai">
+      <div class="proj-top"><span class="proj-num">06</span><span class="chip">AI PLATFORM</span></div>
+      <h3>AI Study Assistant</h3>
+      <ul class="proj-list">
+        <li>Note summarization, quiz generation and study-progress tracking in one app.</li>
+        <li>AI-driven chat and personalized study recommendations via the Groq API.</li>
+      </ul>
+      <div class="proj-stack"><span>Flutter</span><span>React.js</span><span>Groq API</span><span>Provider</span></div>
+      <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub ↗</a>
+    </article>
+  </div>
+
+  <div class="live reveal">
+    <div class="live-copy"><span class="tag">Live on the web</span><div>Hosted projects you can open right now.</div></div>
+    <div class="live-links">
+      <a class="lift" href="https://tanujdarokar.github.io/hostinng__web_app/" target="_blank" rel="noopener"><strong>Hostinng APK Hub ↗</strong><small>Personal APK hosting platform</small></a>
+      <a class="lift" href="https://tanujdarokar.github.io/smart_management_web/" target="_blank" rel="noopener"><strong>Smart Management Web ↗</strong><small>Dashboard and management project</small></a>
+    </div>
+  </div>
+
+  <div class="more">
+    <div class="reveal"><h3>Also on GitHub</h3><p>Smaller experiments and clones, where a lot of the fundamentals got practised.</p></div>
+    <div class="repo-grid">
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/modern_election_app" target="_blank" rel="noopener"><b>modern_election_app ↗</b><span>A digital voting app concept with a modern UI.</span><em>Dart</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/T-Note-App" target="_blank" rel="noopener"><b>T-Note-App ↗</b><span>Note-taking app with theme switching, profile, tasks, settings and logout.</span><em>Dart</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/carbanFootPrint" target="_blank" rel="noopener"><b>carbanFootPrint ↗</b><span>A carbon footprint awareness challenge app.</span><em>Dart</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/ai_assiatant_app" target="_blank" rel="noopener"><b>ai_assistant_app ↗</b><span>An AI assistant app built in Flutter.</span><em>Dart</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/E-Commerce" target="_blank" rel="noopener"><b>E-Commerce ↗</b><span>A Flutter e-commerce app build.</span><em>Dart</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/tic_tac_toe_clone" target="_blank" rel="noopener"><b>tic_tac_toe_clone ↗</b><span>A classic tic-tac-toe game.</span><em>JavaScript</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/music_player_clone" target="_blank" rel="noopener"><b>music_player_clone ↗</b><span>A music player clone.</span><em>HTML</em></a>
+      <a class="repo-card lift" href="https://github.com/tanujdarokar/login_signup_clone" target="_blank" rel="noopener"><b>login_signup_clone ↗</b><span>A login and signup website UI.</span><em>CSS</em></a>
+    </div>
+    <a class="repo-more" href="https://github.com/tanujdarokar?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub →</a>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section wrap">
+  <div class="section-head reveal">
+    <span class="tag">Background</span>
+    <h2 class="h2">Education and track record</h2>
+  </div>
+
+  <div class="card edu-card reveal">
+    <div class="edu-top">
+      <div>
+        <h3>B.Tech in Computer Science and Engineering (Core)</h3>
+        <div class="edu-sub">Parul University, Vadodara, Gujarat</div>
+        <div class="edu-dates">2023 to expected June 2027 · currently in 7th semester</div>
       </div>
-    </section>
+      <span class="edu-gpa">CGPA 6.69 / 10</span>
+    </div>
+    <div class="edu-course">
+      <span>Data Structures and Algorithms</span><span>MEAN Stack</span><span>OOP</span><span>Mobile App Development</span><span>DBMS</span><span>Operating Systems</span>
+    </div>
+  </div>
 
-    <hr class="divider wrap" />
+  <div class="two-col">
+    <div class="card info-card reveal">
+      <h3>Achievements</h3>
+      <div class="achieve-item"><span class="arrow">→</span><p><strong>Prompt Wars Hackathon.</strong> Selected to compete on-site at the Google Office, Gurugram.</p></div>
+      <div class="achieve-item"><span class="arrow">→</span><p><strong>350+ DSA problems</strong> solved in C++ across online judges.</p></div>
+      <div class="achieve-item"><span class="arrow">→</span><p><strong>Apps shipped independently,</strong> from idea to a working, usable product.</p></div>
+    </div>
+    <div class="card info-card reveal">
+      <h3>Certifications</h3>
+      <div class="cert"><strong>Flutter Development Certification</strong><span>Google</span></div>
+      <div class="cert"><strong>MongoDB Certified Developer</strong><span>2025</span></div>
+      <div class="cert"><strong>Software Engineering Virtual Experience</strong><span>J.P. Morgan and Accenture</span></div>
+    </div>
+  </div>
+</section>
 
-    <!-- STACK / SKILLS -->
-    <section class="section-pad wrap" id="stack">
-      <div class="section-head reveal">
-        <span class="tag">Technical stack</span>
-        <h2>Built layer by layer</h2>
-        <p>The same way Tanuj architects his projects — client on top, logic in the middle, data underneath — here's
-          what he reaches for at each layer.</p>
-      </div>
+<!-- CONTACT -->
+<section id="contact" class="contact-wrap wrap">
+  <div class="contact reveal">
+    <h2>Let's build something.</h2>
+    <p>Looking for a fresher Software Development Engineer, Flutter or full-stack role. Based in Pandhurna, Madhya Pradesh, and open to relocation.</p>
+    <div class="contact-links">
+      <a class="solid lift" href="mailto:tanujdarokar777@gmail.com">tanujdarokar777@gmail.com</a>
+      <a class="lift" href="tel:+918602406106">+91 86024 06106</a>
+      <a class="lift" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="lift" href="https://linkedin.com/in/tanuj-darokar-626292288" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+</main>
 
-      <div class="stack reveal">
-        <div class="stack-layer">
-          <div class="layer-meta"><span class="layer-index">01 · CLIENT</span>
-            <h3>Languages & UI</h3>
-          </div>
-          <div class="layer-items">
-            <span class="pill">Dart</span><span class="pill">JavaScript</span><span class="pill">C++</span>
-            <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Flutter</span>
-            <span class="pill">React.js</span><span class="pill">Bootstrap</span>
-          </div>
-        </div>
-        <div class="stack-layer">
-          <div class="layer-meta"><span class="layer-index">02 · STATE</span>
-            <h3>Architecture</h3>
-          </div>
-          <div class="layer-items">
-            <span class="pill">Provider</span><span class="pill">Riverpod</span><span class="pill">Redux / Context
-              API</span>
-            <span class="pill">MVC Architecture</span><span class="pill">setState</span>
-          </div>
-        </div>
-        <div class="stack-layer">
-          <div class="layer-meta"><span class="layer-index">03 · SERVER</span>
-            <h3>APIs & Logic</h3>
-          </div>
-          <div class="layer-items">
-            <span class="pill">Node.js</span><span class="pill">Express.js</span><span class="pill">REST API
-              Design</span>
-            <span class="pill">JWT Auth</span><span class="pill">Python</span>
-          </div>
-        </div>
-        <div class="stack-layer">
-          <div class="layer-meta"><span class="layer-index">04 · DATA</span>
-            <h3>Storage</h3>
-          </div>
-          <div class="layer-items">
-            <span class="pill">MongoDB</span><span class="pill">Firebase Firestore</span><span class="pill">Schema
-              Design</span>
-          </div>
-        </div>
-        <div class="stack-layer">
-          <div class="layer-meta"><span class="layer-index">05 · TOOLING</span>
-            <h3>Workflow</h3>
-          </div>
-          <div class="layer-items">
-            <span class="pill">Git & GitHub</span><span class="pill">VS Code</span><span class="pill">Android
-              Studio</span>
-            <span class="pill">Postman</span><span class="pill">Agile / SDLC</span>
-          </div>
-        </div>
-      </div>
-    </section>
+<footer class="wrap">// built by Tanuj Darokar · updated <span id="year">2026</span></footer>
 
-    <hr class="divider wrap" />
-
-    <!-- PROJECTS -->
-    <section class="section-pad wrap" id="projects">
-      <div class="section-head reveal">
-        <span class="tag">Selected work</span>
-        <h2>Seven products, end to end</h2>
-        <p>Each one designed, built, and deployed solo — from database schema to the screen a user actually taps.</p>
-      </div>
-
-      <div class="projects-grid">
-
-        <div class="proj-card sos reveal">
-          <div class="proj-top">
-            <h3>Women SOS</h3>
-            <span class="status-chip"><span class="dot"></span>SAFETY</span>
-          </div>
-          <div class="proj-stack">
-            <span>Flutter</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>OpenStreetMap
-              API</span>
-          </div>
-          <ul class="proj-list">
-            <li>Real-time emergency alert system dispatching SOS to trusted contacts in under 10 seconds.</li>
-            <li>Live location tracking with continuous sync over custom REST APIs.</li>
-            <li>Secure auth and background push notifications for silent alerts.</li>
-          </ul>
-          <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub <svg
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M7 17L17 7M17 7H8M17 7V16" />
-            </svg></a>
-        </div>
-
-        <div class="proj-card reveal">
-          <div class="proj-top">
-            <h3>Talent Match AI</h3>
-            <span class="status-chip"><span class="dot"></span>AI PLATFORM</span>
-          </div>
-          <div class="proj-stack">
-            <span>Flutter</span><span>Node.js</span><span>Python</span><span>MongoDB</span><span>JWT</span>
-          </div>
-          <ul class="proj-list">
-            <li>AI recruitment platform for resume screening, candidate ranking, and job matching.</li>
-            <li>Semantic search via Sentence Transformers to improve match accuracy.</li>
-            <li>Recruiter dashboard secured with JWT-based authentication.</li>
-          </ul>
-          <a class="proj-link" href="https://github.com/tanujdarokar/talentmatchai" target="_blank" rel="noopener">View
-            on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M7 17L17 7M17 7H8M17 7V16" />
-            </svg></a>
-        </div>
-
-        <div class="proj-card reveal">
-          <div class="proj-top">
-            <h3>Skill Bridge AI</h3>
-            <span class="status-chip"><span class="dot"></span>AI PLATFORM</span>
-          </div>
-          <div class="proj-stack">
-            <span>Flutter</span><span>Express</span><span>MongoDB</span><span>Gemini API</span>
-          </div>
-          <ul class="proj-list">
-            <li>Career-development platform for skill assessment and personalized learning paths.</li>
-            <li>Resume analysis, AI chatbot, and interview-prep tools powered by the Gemini API.</li>
-          </ul>
-          <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub <svg
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M7 17L17 7M17 7H8M17 7V16" />
-            </svg></a>
-        </div>
-
-        <div class="proj-card reveal">
-          <div class="proj-top">
-            <h3>Hospital Management System</h3>
-            <span class="status-chip"><span class="dot"></span>FULL-STACK</span>
-          </div>
-          <div class="proj-stack">
-            <span>React.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
-          </div>
-          <ul class="proj-list">
-            <li>Patient registration, doctor management, and appointment scheduling in one system.</li>
-            <li>Role-based access control across a modular REST API backend.</li>
-            <li>Indexed MongoDB queries to cut latency on high-volume lookups.</li>
-          </ul>
-          <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub <svg
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M7 17L17 7M17 7H8M17 7V16" />
-            </svg></a>
-        </div>
-
-        <div class="proj-card reveal">
-          <div class="proj-top">
-            <h3>Hotel Booking System</h3>
-            <span class="status-chip"><span class="dot"></span>FULL-STACK</span>
-          </div>
-          <div class="proj-stack">
-            <span>React.js</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
-          </div>
-          <ul class="proj-list">
-            <li>Real-time room availability, search filters, and payment integration.</li>
-            <li>Admin dashboard for managing hotels, bookings, and reservation history at scale.</li>
-          </ul>
-          <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub <svg
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M7 17L17 7M17 7H8M17 7V16" />
-            </svg></a>
-        </div>
-
-        <div class="proj-card reveal">
-          <div class="proj-top">
-            <h3>AI Study Assistant</h3>
-            <span class="status-chip"><span class="dot"></span>AI PLATFORM</span>
-          </div>
-          <div class="proj-stack">
-            <span>Flutter</span><span>React.js</span><span>Groq API</span><span>Provider</span>
-          </div>
-          <ul class="proj-list">
-            <li>Note summarization, quiz generation, and study-progress tracking in one app.</li>
-            <li>AI-driven chat and personalized study recommendations via the Groq API.</li>
-          </ul>
-          <a class="proj-link" href="https://github.com/tanujdarokar" target="_blank" rel="noopener">View on GitHub <svg
-              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M7 17L17 7M17 7H8M17 7V16" />
-            </svg></a>
-        </div>
-
-      </div>
-
-      <div class="more-builds">
-        <div class="section-head reveal compact">
-          <span class="tag">More builds</span>
-          <h2 class="small-title">Also on GitHub</h2>
-          <p>Smaller experiments and clones — where a lot of the fundamentals got practiced.</p>
-        </div>
-
-        <div class="repo-grid">
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/modern_election_app" target="_blank"
-                rel="noopener">modern_election_app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">A digital voting app concept with a modern UI.</p>
-            <div class="repo-meta"><span class="lang-dot lang-dart"></span>Dart · Updated May 1</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/T-Note-App" target="_blank" rel="noopener">T-Note-App <svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">Note-taking app with theme switching, profile, tasks, settings, and logout.</p>
-            <div class="repo-meta"><span class="lang-dot lang-dart"></span>Dart · Updated Dec 2025</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/carbanFootPrint" target="_blank" rel="noopener">carbanFootPrint
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">A carbon footprint awareness challenge app.</p>
-            <div class="repo-meta"><span class="lang-dot lang-dart"></span>Dart · Updated last month</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/ai_assiatant_app" target="_blank" rel="noopener">ai_assistant_app
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">An AI assistant app built in Flutter.</p>
-            <div class="repo-meta"><span class="lang-dot lang-dart"></span>Dart · Updated May 28</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/E-Commerce" target="_blank" rel="noopener">E-Commerce <svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">A Flutter e-commerce app build.</p>
-            <div class="repo-meta"><span class="lang-dot lang-dart"></span>Dart · Updated May 28</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/tic_tac_toe_clone" target="_blank"
-                rel="noopener">tic_tac_toe_clone <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">A classic tic-tac-toe game.</p>
-            <div class="repo-meta"><span class="lang-dot lang-js"></span>JavaScript · Updated last month</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/music_player_clone" target="_blank"
-                rel="noopener">music_player_clone <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">A music player clone.</p>
-            <div class="repo-meta"><span class="lang-dot lang-html"></span>HTML · Updated last month</div>
-          </div>
-
-          <div class="repo-card reveal">
-            <div class="repo-top">
-              <a href="https://github.com/tanujdarokar/login_signup_clone" target="_blank"
-                rel="noopener">login_signup_clone <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2">
-                  <path d="M7 17L17 7M17 7H8M17 7V16" />
-                </svg></a>
-              <span class="repo-badge">Public</span>
-            </div>
-            <p class="repo-desc">A login and signup website UI.</p>
-            <div class="repo-meta"><span class="lang-dot lang-css"></span>CSS · Updated last month</div>
-          </div>
-        </div>
-
-        <a class="repo-more reveal" href="https://github.com/tanujdarokar?tab=repositories" target="_blank"
-          rel="noopener">See all repositories on GitHub →</a>
-      </div>
-    </section>
-
-    <hr class="divider wrap" />
-
-    <!-- EDUCATION + ACHIEVEMENTS -->
-    <section class="section-pad wrap" id="education">
-      <div class="section-head reveal">
-        <span class="tag">Background</span>
-        <h2>Education & track record</h2>
-      </div>
-
-      <div class="edu-card reveal spaced">
-        <div class="edu-top">
-          <h3>B.Tech in Computer Science & Engineering (Core)</h3>
-          <span class="edu-gpa">CGPA 6.69 / 10</span>
-        </div>
-        <div class="edu-sub">Parul University, Gujarat</div>
-        <div class="edu-dates">2023 — Expected June 2027 · Currently 7th Semester</div>
-        <div class="edu-course">
-          <span>Data Structures & Algorithms</span><span>MEAN Stack</span><span>OOP</span>
-          <span>Mobile App Development</span><span>DBMS</span><span>Operating Systems</span>
-        </div>
-      </div>
-
-      <div class="two-col">
-        <div class="info-card reveal">
-          <h3>Achievements</h3>
-          <div class="achieve-item"><span class="idx mono">→</span>
-            <p><strong>Prompt Wars Hackathon</strong> — selected to compete on-site at the Google Office, Gurugram.</p>
-          </div>
-          <div class="achieve-item"><span class="idx mono">→</span>
-            <p><strong>350+ DSA problems</strong> solved in C++ across online judges.</p>
-          </div>
-          <div class="achieve-item"><span class="idx mono">→</span>
-            <p><strong>6+ apps shipped</strong> independently, from idea to a working, usable product.</p>
-          </div>
-        </div>
-        <div class="info-card reveal">
-          <h3>Certifications</h3>
-          <ul class="cert-list">
-            <li><strong>Flutter Development Certification</strong><span>Google</span></li>
-            <li><strong>MongoDB Certified Developer</strong><span>2025</span></li>
-            <li><strong>Software Engineering Virtual Experience</strong><span>J.P. Morgan & Accenture</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section-pad wrap" id="contact">
-      <div class="contact reveal">
-        <h2>Let's build something.</h2>
-        <p>Looking for a fresher Software Development Engineer, Flutter, or full-stack role. Currently based in
-          Pandhurna, Madhya Pradesh — open to relocation.</p>
-        <div class="contact-links">
-          <a href="mailto:tanujdarokar777@gmail.com">✉ tanujdarokar777@gmail.com</a>
-          <a href="tel:+918602406106">☎ +91-8602406106</a>
-          <a href="https://github.com/tanujdarokar" target="_blank" rel="noopener">⌥ GitHub</a>
-          <a href="https://linkedin.com/in/tanuj-darokar-626292288" target="_blank" rel="noopener">in LinkedIn</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>// built by Tanuj Darokar — updated 2026</p>
-  </footer>
-
-  <script src="script.js"></script>
-
+<script src="script.js"></script>
 </body>
-
 </html>
