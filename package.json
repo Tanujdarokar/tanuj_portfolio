@@ -1,0 +1,21 @@
+{
+  "name": "tanuj-portfolio",
+  "version": "1.0.26",
+  "description": "Tanuj Darokar — TD/OS v1.0.26 Developer Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "flutter",
+    "react",
+    "node"
+  ],
+  "author": "Tanuj Darokar",
+  "license": "MIT"
+}

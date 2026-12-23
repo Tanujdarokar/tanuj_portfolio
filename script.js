@@ -1,1087 +1,1118 @@
-/* ==========================================================================
-   TD/OS v1.0.26 — DEVELOPER BUILD CONSOLE ENGINE (JS)
-   ========================================================================== */
-
 (function () {
   'use strict';
 
-  /* ==========================================================================
-     01. STRUCTURED DATA ARRAYS (EASY CONTENT UPDATES)
-     ========================================================================== */
+  /* =========================================================
+     DATA ARRAYS (Edit content here)
+     ========================================================= */
+  const ROLES_DATA = {
+    flutter: {
+      label: 'Flutter / Mobile',
+      tagline:
+        'I ship mobile and web products end to end: Flutter apps, Node.js APIs, MongoDB and AI integrations. Open to fresher SDE, Flutter and full-stack roles.',
+      resumeUrl: 'assets/resumes/Tanuj_Darokar_Flutter.pdf',
+      priorityTags: ['mobile', 'ai', 'full-stack', 'web']
+    },
+    web: {
+      label: 'Full-Stack / Web',
+      tagline:
+        'I build responsive React.js web apps, RESTful Node.js & Express APIs, and MongoDB backends end to end. Open to fresher full-stack, web and SDE roles.',
+      resumeUrl: 'assets/resumes/Tanuj_Darokar_Web.pdf',
+      priorityTags: ['full-stack', 'web', 'ai', 'mobile']
+    },
+    sde: {
+      label: 'SDE / Backend',
+      tagline:
+        'I engineer reliable backend services in Node.js, FastAPI and C++ with 400+ DSA problems solved. Open to fresher SDE, backend and full-stack roles.',
+      resumeUrl: 'assets/resumes/Tanuj_Darokar_SDE.pdf',
+      priorityTags: ['ai', 'full-stack', 'mobile', 'web']
+    }
+  };
 
-  // Capability Matrix Skills
-  var SKILLS_DATA = [
+  const SKILLS_DATA = [
     {
-      code: "LNG / UI",
-      title: "Languages & UI",
-      skills: [
-        { name: "Dart", projects: ["Women SOS", "Talent Match AI", "Skill Bridge AI", "AI Study Assistant"] },
-        { name: "JavaScript", projects: ["Hospital Management System", "Hotel Booking System", "Talent Match AI"] },
-        { name: "C++", projects: ["350+ DSA Solutions", "Algorithmic Logic"] },
-        { name: "HTML5 & CSS3", projects: ["Portfolio Website", "Web Hubs"] },
-        { name: "Flutter", projects: ["Women SOS", "Talent Match AI", "Skill Bridge AI", "AI Study Assistant"] },
-        { name: "React.js", projects: ["Hospital Management System", "Hotel Booking System", "AI Study Assistant"] },
-        { name: "Bootstrap", projects: ["Admin Dashboards"] }
+      header: 'LNG · 8',
+      items: [
+        { name: 'Dart', projects: 'Women SOS, Talent Match AI, Skill Bridge AI, AI Study Assistant' },
+        { name: 'JavaScript ES6+', projects: 'Hospital Management, Hotel Booking System, CareerConnect, AppSphere' },
+        { name: 'C++', projects: '400+ DSA Problems (LeetCode)' },
+        { name: 'Python', projects: 'Talent Match AI, AppleSupport AI' },
+        { name: 'HTML5', projects: 'CareerConnect, AppSphere' },
+        { name: 'CSS3', projects: 'CareerConnect, AppSphere' }
       ]
     },
     {
-      code: "STATE / ARCH",
-      title: "State & Architecture",
-      skills: [
-        { name: "Provider", projects: ["Women SOS", "AI Study Assistant"] },
-        { name: "Riverpod", projects: ["Skill Bridge AI", "Flutter Mobile"] },
-        { name: "Context API / Redux", projects: ["Hospital Management System", "Hotel Booking System"] },
-        { name: "MVC Architecture", projects: ["Node.js Backends", "Express REST APIs"] }
+      header: 'UI · 6',
+      items: [
+        { name: 'Flutter', projects: 'Women SOS, Talent Match AI, Skill Bridge AI, AI Study Assistant' },
+        { name: 'React.js', projects: 'Hospital Management, Hotel Booking System, Zidio Intern' },
+        { name: 'Bootstrap', projects: 'CareerConnect, Web Prototypes' },
+        { name: 'Responsive Design', projects: 'AppSphere, CareerConnect, Hospital Management' },
+        { name: 'Accessibility', projects: 'CareerConnect, AppSphere, Portfolio' }
       ]
     },
     {
-      code: "API / SERVER",
-      title: "Backend & Server Logic",
-      skills: [
-        { name: "Node.js", projects: ["Women SOS", "Talent Match AI", "Hospital Management", "Hotel Booking"] },
-        { name: "Express.js", projects: ["REST Endpoints", "Modular Backends"] },
-        { name: "REST API Design", projects: ["Women SOS", "Skill Bridge AI"] },
-        { name: "JWT Authentication", projects: ["Talent Match AI", "Hospital Management"] },
-        { name: "Python", projects: ["Talent Match AI NLP Pipelines"] }
+      header: 'STATE · 5',
+      items: [
+        { name: 'Provider', projects: 'AI Study Assistant, Women SOS' },
+        { name: 'Riverpod', projects: 'Skill Bridge AI, Talent Match AI' },
+        { name: 'setState', projects: 'Flutter Core Components' },
+        { name: 'Context API / Redux', projects: 'Hospital Management, Hotel Booking System' },
+        { name: 'MVC', projects: 'Node.js & Express APIs' }
       ]
     },
     {
-      code: "DATA / STORE",
-      title: "Databases & Storage",
-      skills: [
-        { name: "MongoDB", projects: ["Women SOS", "Talent Match AI", "Hospital Management", "Hotel Booking"] },
-        { name: "Firebase Firestore", projects: ["Realtime Auth & Sync"] },
-        { name: "Schema & Query Optimization", projects: ["Hospital Management Indexing"] }
+      header: 'API · 6',
+      items: [
+        { name: 'Node.js', projects: 'Women SOS, Hospital Management, Hotel Booking System, Zidio Intern' },
+        { name: 'Express.js', projects: 'Skill Bridge AI, Hospital Management, Hotel Booking System' },
+        { name: 'FastAPI', projects: 'AppleSupport AI' },
+        { name: 'REST', projects: 'Women SOS, Hospital Management, Hotel Booking System, Zidio Intern' },
+        { name: 'JWT Auth', projects: 'Talent Match AI, Hospital Management, Hotel Booking System' },
+        { name: 'CRUD', projects: 'Hospital Management, Hotel Booking System, Zidio Intern' }
       ]
     },
     {
-      code: "AI / NLP",
-      title: "AI Integration & ML",
-      skills: [
-        { name: "Gemini API", projects: ["Skill Bridge AI"] },
-        { name: "Groq API", projects: ["AI Study Assistant"] },
-        { name: "Sentence Transformers", projects: ["Talent Match AI (Candidate Ranking)"] }
+      header: 'DB + AI · 7',
+      items: [
+        { name: 'MongoDB', projects: 'Women SOS, Hospital Management, Hotel Booking System, Zidio Intern' },
+        { name: 'Firestore', projects: 'Mobile Real-time Sync Prototypes' },
+        { name: 'Gemini API', projects: 'Skill Bridge AI' },
+        { name: 'Groq API', projects: 'AI Study Assistant' },
+        { name: 'scikit-learn', projects: 'AppleSupport AI' },
+        { name: 'FAISS', projects: 'AppleSupport AI' },
+        { name: 'Sentence Transformers', projects: 'Talent Match AI' }
       ]
     },
     {
-      code: "TOOLS / DEV",
-      title: "Dev Tools & Workflow",
-      skills: [
-        { name: "Git & GitHub", projects: ["Version Control Across All Projects"] },
-        { name: "VS Code & Android Studio", projects: ["Primary IDEs"] },
-        { name: "Postman", projects: ["API Testing & Documentation"] },
-        { name: "Agile / SDLC", projects: ["Product Iteration Cycles"] }
+      header: 'TOOLS · 8',
+      items: [
+        { name: 'Git', projects: 'All Projects' },
+        { name: 'GitHub', projects: 'All Projects, AppSphere' },
+        { name: 'Postman', projects: 'Women SOS, Hospital Management, Hotel Booking System, AppleSupport AI' },
+        { name: 'pytest', projects: 'AppleSupport AI' },
+        { name: 'VS Code', projects: 'Web, Backend & AI Projects' },
+        { name: 'Android Studio', projects: 'Women SOS, Talent Match AI, Skill Bridge AI, AI Study Assistant' },
+        { name: 'Web Crypto API', projects: 'CareerConnect' },
+        { name: 'CSP', projects: 'CareerConnect, AppSphere' }
       ]
     }
   ];
 
-  // Projects Case Files
-  var PROJECTS_DATA = [
+  // TODO: Replace placeholder GitHub and Live Demo URLs with your actual project repositories and live deployments.
+  const PROJECTS_DATA = [
     {
-      id: "CASE-001",
-      cat: "mobile",
-      catLabel: "MOBILE · SAFETY",
-      title: "Women SOS",
-      shortDesc: "Real-time emergency alert system dispatching SOS alerts to trusted contacts in under 10 seconds with continuous live location tracking.",
-      problem: "Traditional safety apps often fail in critical moments due to slow alert dispatch latency, unreliable location updates, or complex multi-step UI activation.",
-      solution: "Engineered a low-latency alert system with continuous GPS coordinate streaming over lightweight REST APIs, coupled with silent background push notifications for emergency contacts.",
-      outcome: "Dispatches panic alerts in under 10 seconds. Integrated with OpenStreetMap API for accurate real-time location mapping.",
-      stack: ["Flutter", "Node.js", "Express", "MongoDB", "OpenStreetMap API"],
-      githubUrl: "https://github.com/tanujdarokar",
-      demoUrl: null,
-      iconSvg: '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>'
+      id: 'CASE-001',
+      categoryLabel: 'CASE-001 · MOBILE',
+      tags: ['mobile'],
+      title: 'Women SOS',
+      description: 'One-tap emergency alerts with live location shared to trusted contacts in under 10 seconds.',
+      stack: ['Flutter', 'Node.js', 'MongoDB', 'OpenStreetMap'],
+      problem: 'During emergencies, multi-step calling or messaging wastes critical seconds and fails to transmit real-time coordinates reliably.',
+      solution: 'Built a single-tap Flutter SOS workflow backed by Node.js and MongoDB that resolves GPS coordinates on OpenStreetMap and dispatches alerts immediately.',
+      outcome: 'Delivers live location and emergency notifications to trusted contacts in under 10 seconds.',
+      githubUrl: 'https://github.com/placeholder-username/women-sos',
+      demoUrl: 'https://example.com/women-sos'
     },
     {
-      id: "CASE-002",
-      cat: "ai",
-      catLabel: "AI · RECRUITMENT",
-      title: "Talent Match AI",
-      shortDesc: "AI recruitment platform utilizing Sentence Transformers for candidate ranking, semantic resume screening, and automated job matching.",
-      problem: "Keyword-based ATS filters miss qualified candidates whose resumes use alternative phrasing or non-standard technical terms.",
-      solution: "Implemented semantic vector embedding search via Python Sentence Transformers to match candidate skills with job descriptions beyond exact string matches.",
-      outcome: "Dramatically improved match accuracy. Includes a recruiter dashboard secured with JWT-based authentication.",
-      stack: ["Flutter", "Node.js", "Python", "MongoDB", "JWT"],
-      githubUrl: "https://github.com/tanujdarokar/talentmatchai",
-      demoUrl: null,
-      iconSvg: '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg>'
+      id: 'CASE-002',
+      categoryLabel: 'CASE-002 · MOBILE + AI',
+      tags: ['mobile', 'ai'],
+      title: 'Talent Match AI',
+      description: 'Resume screening and candidate ranking with semantic search across Admin, Recruiter and Candidate roles.',
+      stack: ['Flutter', 'Python', 'JWT', 'Sentence Transformers'],
+      problem: 'Keyword-based resume screening overlooks qualified candidates who phrase equivalent skills differently.',
+      solution: 'Implemented semantic embedding matching with Sentence Transformers in Python and a role-based Flutter client secured by JWT authentication.',
+      outcome: 'Ranks applicants by contextual skill similarity across Admin, Recruiter and Candidate workflows.',
+      githubUrl: 'https://github.com/placeholder-username/talent-match-ai',
+      demoUrl: 'https://example.com/talent-match-ai'
     },
     {
-      id: "CASE-003",
-      cat: "ai",
-      catLabel: "AI · CAREER",
-      title: "Skill Bridge AI",
-      shortDesc: "Career development platform providing AI resume analysis, automated interview prep, and personalized skill learning paths via Gemini API.",
-      problem: "Students and freshers lack personalized feedback on resume gaps and technical interview preparedness.",
-      solution: "Leveraged Google Gemini API to analyze resume text against industry roles, generating tailored interview practice questions and learning roadmaps.",
-      outcome: "Delivered instantaneous multi-turn career coaching and actionable resume improvement feedback.",
-      stack: ["Flutter", "Express", "MongoDB", "Gemini API"],
-      githubUrl: "https://github.com/tanujdarokar",
-      demoUrl: null,
-      iconSvg: '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'
+      id: 'CASE-003',
+      categoryLabel: 'CASE-003 · MOBILE + AI',
+      tags: ['mobile', 'ai'],
+      title: 'Skill Bridge AI',
+      description: 'Career growth app with Gemini-powered resume analysis, learning paths and interview prep chatbot.',
+      stack: ['Flutter', 'Express', 'Gemini API'],
+      problem: 'Students and freshers struggle to identify concrete skill gaps between their current resume and target engineering roles.',
+      solution: 'Created a Flutter app connected to an Express.js service using Gemini API to analyze resumes, generate tailored roadmaps and run mock Q&A.',
+      outcome: 'Provides structured gap reports, learning milestones and interactive interview practice in one mobile workspace.',
+      githubUrl: 'https://github.com/placeholder-username/skill-bridge-ai',
+      demoUrl: 'https://example.com/skill-bridge-ai'
     },
     {
-      id: "CASE-004",
-      cat: "fullstack",
-      catLabel: "FULL-STACK · HEALTHCARE",
-      title: "Hospital Management System",
-      shortDesc: "Full-stack healthcare operations platform managing patient registration, doctor schedules, and appointment workflows with role-based access.",
-      problem: "Manual hospital record-keeping leads to booking conflicts, delayed patient care, and unindexed database bottlenecks.",
-      solution: "Designed a modular Node/Express backend with indexed MongoDB queries and role-based JWT access control for administrators, doctors, and patients.",
-      outcome: "Cut patient registration lookup latency and eliminated schedule overlaps across departments.",
-      stack: ["React.js", "Node.js", "Express", "MongoDB"],
-      githubUrl: "https://github.com/tanujdarokar",
-      demoUrl: null,
-      iconSvg: '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>'
+      id: 'CASE-004',
+      categoryLabel: 'CASE-004 · MOBILE + AI',
+      tags: ['mobile', 'ai'],
+      title: 'AI Study Assistant',
+      description: 'Note summaries, quiz generation, study plans and progress analytics via the Groq API.',
+      stack: ['Flutter', 'Provider', 'Groq API'],
+      problem: 'Reviewing dense lecture notes manually makes active recall and consistent exam planning slow.',
+      solution: 'Engineered a Flutter client with Provider state management integrated with low-latency Groq inference for instant summaries, quizzes and schedules.',
+      outcome: 'Turns raw study notes into structured revision plans, practice quizzes and completion metrics.',
+      githubUrl: 'https://github.com/placeholder-username/ai-study-assistant',
+      demoUrl: 'https://example.com/ai-study-assistant'
     },
     {
-      id: "CASE-005",
-      cat: "fullstack",
-      catLabel: "FULL-STACK · TRAVEL",
-      title: "Hotel Booking System",
-      shortDesc: "Comprehensive reservation portal featuring real-time room availability, granular search filters, payment gateway, and an admin management dashboard.",
-      problem: "Booking platforms need real-time synchronization between room inventory updates and customer checkout flows.",
-      solution: "Built a responsive React interface connected to an Express backend supporting transaction-safe booking operations and administrative analytics.",
-      outcome: "Scalable reservation engine capable of handling concurrent room lookups and inventory lockouts.",
-      stack: ["React.js", "Node.js", "Express", "MongoDB"],
-      githubUrl: "https://github.com/tanujdarokar",
-      demoUrl: null,
-      iconSvg: '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>'
+      id: 'CASE-005',
+      categoryLabel: 'CASE-005 · FULL-STACK',
+      tags: ['full-stack'],
+      title: 'Hospital Management',
+      description: 'Patient registration, doctor scheduling and role-based access control.',
+      stack: ['React', 'Node.js', 'MongoDB'],
+      problem: 'Paper-based or fragmented clinic records cause scheduling conflicts and slow patient intake.',
+      solution: 'Developed a MERN application separating Admin, Doctor and Patient views with protected routes, appointment slots and persistent records.',
+      outcome: 'Streamlines intake, doctor availability tracking and role-scoped medical workflows.',
+      githubUrl: 'https://github.com/placeholder-username/hospital-management',
+      demoUrl: 'https://example.com/hospital-management'
     },
     {
-      id: "CASE-006",
-      cat: "ai",
-      catLabel: "AI · EDUCATION",
-      title: "AI Study Assistant",
-      shortDesc: "Intelligent note summarization, automated quiz generation, and personalized study progress tracking powered by the ultra-fast Groq API.",
-      problem: "Students struggle to digest long lecture transcripts and convert study notes into active recall quizzes.",
-      solution: "Integrated Groq Llama-3 API for sub-second text summarization and automated multiple-choice quiz extraction.",
-      outcome: "Provides instant study guide synthesis and active retention testing with minimal API latency.",
-      stack: ["Flutter", "React.js", "Groq API", "Provider"],
-      githubUrl: "https://github.com/tanujdarokar",
-      demoUrl: null,
-      iconSvg: '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>'
+      id: 'CASE-006',
+      categoryLabel: 'CASE-006 · FULL-STACK',
+      tags: ['full-stack'],
+      title: 'Hotel Booking System',
+      description: 'Real-time room availability, search filters, admin dashboard and payments.',
+      stack: ['React', 'Node.js', 'MongoDB'],
+      problem: 'Manual reservation tracking risks double-bookings and lacks instant price and amenity filtering.',
+      solution: 'Built a full-stack React, Node.js and MongoDB booking platform with date-range availability checks, admin room management and payment flow.',
+      outcome: 'Supports real-time room discovery, filtered search and end-to-end reservation management.',
+      githubUrl: 'https://github.com/placeholder-username/hotel-booking-system',
+      demoUrl: 'https://example.com/hotel-booking-system'
+    },
+    {
+      id: 'CASE-007',
+      categoryLabel: 'CASE-007 · AI + BACKEND',
+      tags: ['ai'],
+      title: 'AppleSupport AI',
+      description: 'Support agent with query classification, semantic ticket retrieval, human escalation and a pytest-verified test bench.',
+      stack: ['FastAPI', 'FAISS', 'scikit-learn'],
+      problem: 'High-volume support queues require accurate triage between self-serve knowledge answers and urgent human escalations.',
+      solution: 'Combined a scikit-learn query classifier, FAISS vector retrieval over support tickets and FastAPI endpoints with automated pytest verification.',
+      outcome: 'Delivers fast semantic resolution with deterministic escalation paths verified by a pytest suite.',
+      githubUrl: 'https://github.com/placeholder-username/applesupport-ai',
+      demoUrl: 'https://example.com/applesupport-ai'
+    },
+    {
+      id: 'CASE-008',
+      categoryLabel: 'CASE-008 · WEB',
+      tags: ['web'],
+      title: 'CareerConnect',
+      description: '40+ job and internship listings, multi-criteria filters and five-language support.',
+      stack: ['JavaScript', 'Web Crypto', 'i18n'],
+      problem: 'Early-career applicants need a fast, accessible job board that works across regional languages without heavy frameworks.',
+      solution: 'Authored a vanilla JavaScript portal featuring multi-criteria filtering, Web Crypto utilities and a 5-language i18n dictionary.',
+      outcome: 'Serves 40+ curated listings with instant filtering and localized UI switching.',
+      githubUrl: 'https://github.com/placeholder-username/careerconnect',
+      demoUrl: 'https://example.com/careerconnect'
+    },
+    {
+      id: 'CASE-009',
+      categoryLabel: 'CASE-009 · WEB',
+      tags: ['web'],
+      title: 'AppSphere',
+      description: 'Showcase for 9+ Android, AI and web apps with live search, filters and dark/light themes.',
+      stack: ['HTML/CSS/JS', 'Canvas', 'GitHub Pages'],
+      problem: 'Presenting mobile, AI and web builds in a single place often feels cluttered without structured search and filtering.',
+      solution: 'Created a zero-dependency static showcase with Canvas visuals, live search, category filters and theme switching deployed on GitHub Pages.',
+      outcome: 'Catalogs 9+ shipped apps with instant client-side discovery and zero build overhead.',
+      githubUrl: 'https://github.com/placeholder-username/appsphere',
+      demoUrl: 'https://example.com/appsphere'
     }
   ];
 
-  // Github Repositories
-  var GITHUB_REPOS = [
-    { name: "modern_election_app", desc: "Digital voting application concept with modern UI.", lang: "Dart" },
-    { name: "T-Note-App", desc: "Note app with theme toggle, tasks & settings.", lang: "Dart" },
-    { name: "carbanFootPrint", desc: "Carbon footprint awareness & tracking app.", lang: "Dart" },
-    { name: "ai_assiatant_app", desc: "AI assistant application built in Flutter.", lang: "Dart" },
-    { name: "E-Commerce", desc: "Flutter e-commerce store frontend & catalog.", lang: "Dart" },
-    { name: "tic_tac_toe_clone", desc: "Classic interactive tic-tac-toe browser game.", lang: "JavaScript" },
-    { name: "music_player_clone", desc: "Custom audio player web interface.", lang: "HTML" },
-    { name: "login_signup_clone", desc: "Authentication UI web components.", lang: "CSS" }
+  const CERTS_DATA = {
+    certifications: [
+      { key: 'CRED-01', value: 'MongoDB Certified Developer (2025)' },
+      { key: 'CRED-02', value: 'Flutter Development Certification' },
+      { key: 'CRED-03', value: 'J.P. Morgan & Accenture Software Engineering Virtual Experience (Forage)' }
+    ],
+    scoreboard: [
+      { key: 'EVENT', value: 'Prompt Wars Hackathon' },
+      { key: 'VENUE', value: 'Google Office, Gurugram (on-site)' },
+      { key: 'DSA', value: '400+ problems solved in C++' },
+      { key: 'LEETCODE', value: 'Tanuj_Darokar' }
+    ]
+  };
+
+  const TYPEWRITER_ROLES = [
+    'Flutter & Full-Stack Developer',
+    'Software Engineer',
+    'AI App Builder'
   ];
 
-  // Timeline Events
-  var TIMELINE_DATA = [
-    {
-      date: "[2023 - 2027]",
-      badge: "ACADEMIC",
-      title: "B.Tech in Computer Science & Engineering (Core)",
-      desc: "Parul University, Vadodara, Gujarat. Currently in 7th semester (CGPA 6.69 / 10). Focused on Data Structures, OOP, DBMS, Mobile Development & Operating Systems.",
-      logPath: "/var/log/parul_university_cse.log"
-    },
-    {
-      date: "[2024]",
-      badge: "ACHIEVEMENT",
-      title: "Prompt Wars Hackathon Finalist — Google Office, Gurugram",
-      desc: "Selected to compete on-site at the Google Office in Gurugram, building advanced prompt engineering and generative AI workflows under competitive constraints.",
-      logPath: "/var/log/google_hackathon_finalist.log"
-    },
-    {
-      date: "[2025]",
-      badge: "CERTIFIED",
-      title: "MongoDB Certified Developer",
-      desc: "Validated expertise in MongoDB schema design, indexing strategies, aggregation pipelines, and data modeling for high-scale applications.",
-      logPath: "/var/log/mongodb_certification_2025.log"
-    },
-    {
-      date: "[2024]",
-      badge: "CERTIFIED",
-      title: "Google Flutter Development Certification",
-      desc: "Earned official certification covering reactive state management (Provider/Riverpod), cross-platform mobile UI engineering, and native hardware interop.",
-      logPath: "/var/log/google_flutter_cert.log"
-    },
-    {
-      date: "[2024]",
-      badge: "VIRTUAL ENGAGEMENT",
-      title: "Software Engineering Virtual Experience (J.P. Morgan & Accenture)",
-      desc: "Completed virtual engineering programs covering architecture analysis, data visualizations, and software engineering best practices.",
-      logPath: "/var/log/jpmorgan_accenture_virtual.log"
-    },
-    {
-      date: "[ONGOING]",
-      badge: "PROBLEM SOLVING",
-      title: "400+ Data Structures & Algorithms Problems Solved in C++",
-      desc: "Rigorous practice across online judge platforms covering Dynamic Programming, Graphs, Trees, Arrays, and Binary Search algorithms.",
-      logPath: "/usr/bin/cpp_dsa_practice.log"
-    }
+  const FILTER_LABELS = [
+    { id: 'all', label: 'All' },
+    { id: 'mobile', label: 'Mobile' },
+    { id: 'ai', label: 'AI' },
+    { id: 'full-stack', label: 'Full-stack' },
+    { id: 'web', label: 'Web' }
   ];
 
-  // Scoreboard Entries
-  var SCOREBOARD_DATA = [
-    { pos: "FINALIST", result: "On-Site Finalist", event: "Prompt Wars Hackathon", venue: "Google Office, Gurugram", year: "2024" },
-    { pos: "CERTIFIED", result: "Certified Dev", event: "MongoDB Developer Exam", venue: "MongoDB University", year: "2025" },
-    { pos: "CERTIFIED", result: "Certified Dev", event: "Flutter Developer Certification", venue: "Google", year: "2024" },
-    { pos: "SOLVED", result: "400+ Problems", event: "C++ DSA Problem Solving", venue: "LeetCode / GFG", year: "2023-26" }
-  ];
+  const FLAG_META = {
+    logo: 'Logo sequence unlocked (5x click)',
+    shell: 'Hidden shell accessed',
+    konami: 'Konami code activated',
+    sections: 'All portfolio sections visited',
+    email: 'Contact email copied',
+    filters: 'All project filters explored'
+  };
 
-  // Certifications
-  var CERTS_DATA = [
-    {
-      code: "CRED-01",
-      title: "Flutter Development Certification",
-      issuer: "Google",
-      verifyUrl: "https://github.com/tanujdarokar"
-    },
-    {
-      code: "CRED-02",
-      title: "MongoDB Certified Developer",
-      issuer: "MongoDB Inc. (2025)",
-      verifyUrl: "https://github.com/tanujdarokar"
-    },
-    {
-      code: "CRED-03",
-      title: "Software Engineering Virtual Experience",
-      issuer: "J.P. Morgan & Accenture",
-      verifyUrl: "https://github.com/tanujdarokar"
-    }
-  ];
+  /* =========================================================
+     STATE & SAFE STORAGE
+     ========================================================= */
+  const prefersReducedMotion =
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ==========================================================================
-     02. EASTER EGG FLAGS ENGINE (FLAGS 0/6)
-     ========================================================================== */
+  let activeRole = 'flutter';
+  let activeFilter = 'all';
+  let logoClicks = 0;
+  let lastModalTrigger = null;
+  let lastShellTrigger = null;
 
-  var TOTAL_FLAGS = 6;
-  var unlockedFlags = new Set();
+  const visitedSections = new Set();
+  const usedFilters = new Set(['all']);
+  const unlockedFlags = new Set();
 
-  function loadFlags() {
+  function safeGetSession(key) {
     try {
-      var saved = localStorage.getItem('tdos_flags');
-      if (saved) {
-        JSON.parse(saved).forEach(function (f) { unlockedFlags.add(f); });
-      }
-    } catch (e) {}
-    updateFlagWidget();
-  }
-
-  function saveFlags() {
-    try {
-      localStorage.setItem('tdos_flags', JSON.stringify(Array.from(unlockedFlags)));
-    } catch (e) {}
-    updateFlagWidget();
-  }
-
-  function unlockFlag(id, title) {
-    if (!unlockedFlags.has(id)) {
-      unlockedFlags.add(id);
-      saveFlags();
-      showToast("🚩 EASTER EGG UNLOCKED [" + unlockedFlags.size + "/" + TOTAL_FLAGS + "]: " + title);
+      return window.sessionStorage.getItem(key);
+    } catch (_err) {
+      return null;
     }
   }
 
-  function updateFlagWidget() {
-    var el = document.getElementById('flag-count');
-    if (el) el.textContent = unlockedFlags.size;
+  function safeSetSession(key, value) {
+    try {
+      window.sessionStorage.setItem(key, value);
+    } catch (_err) {
+      /* Ignore storage quota or private mode restrictions */
+    }
   }
 
-  /* ==========================================================================
-     03. TOAST NOTIFICATION SYSTEM
-     ========================================================================== */
+  /* =========================================================
+     TOASTS & FLAGS
+     ========================================================= */
+  const toastContainer = document.getElementById('toast-container');
+  const flagsCounter = document.getElementById('flags-counter');
 
-  function showToast(message, duration) {
-    duration = duration || 4000;
-    var container = document.getElementById('toast-container');
-    if (!container) return;
-
-    var toast = document.createElement('div');
+  function showToast(message) {
+    if (!toastContainer) return;
+    const toast = document.createElement('div');
     toast.className = 'toast';
-    toast.innerHTML = '<span class="toast-dot"></span><span>' + message + '</span>';
-    container.appendChild(toast);
-
-    setTimeout(function () {
-      toast.classList.add('dismissing');
-      setTimeout(function () {
-        if (toast.parentNode) toast.parentNode.removeChild(toast);
-      }, 300);
-    }, duration);
+    toast.textContent = message;
+    toastContainer.appendChild(toast);
+    window.setTimeout(function () {
+      toast.remove();
+    }, 3200);
   }
 
-  /* ==========================================================================
-     04. PRELOADER & BOOT SEQUENCE
-     ========================================================================== */
+  function updateFlagsUI() {
+    if (flagsCounter) {
+      flagsCounter.textContent = 'FLAGS ' + unlockedFlags.size + '/6';
+    }
+  }
 
-  function initPreloader() {
-    var bootScreen = document.getElementById('boot-screen');
-    var bootBar = document.getElementById('boot-bar');
+  function unlockFlag(flagKey) {
+    if (unlockedFlags.has(flagKey)) return;
+    unlockedFlags.add(flagKey);
+    safeSetSession('td_flags', JSON.stringify(Array.from(unlockedFlags)));
+    updateFlagsUI();
+    showToast('FLAG ' + unlockedFlags.size + '/6: ' + (FLAG_META[flagKey] || flagKey));
+  }
+
+  (function restoreFlags() {
+    const saved = safeGetSession('td_flags');
+    if (saved) {
+      try {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) {
+          parsed.forEach(function (k) {
+            if (FLAG_META[k]) unlockedFlags.add(k);
+          });
+        }
+      } catch (_err) {
+        /* Ignore malformed JSON */
+      }
+    }
+    updateFlagsUI();
+  })();
+
+  /* =========================================================
+     BOOT PRELOADER
+     ========================================================= */
+  (function initBootScreen() {
+    const bootScreen = document.getElementById('boot-screen');
+    const bootFill = document.getElementById('boot-progress-fill');
     if (!bootScreen) return;
 
-    // Check session storage so preloader shows only once per session
-    if (sessionStorage.getItem('tdos_booted') === 'true') {
-      bootScreen.classList.add('dismissed');
+    if (prefersReducedMotion || safeGetSession('td_boot_seen') === '1') {
+      bootScreen.classList.add('hidden');
+      bootScreen.setAttribute('aria-hidden', 'true');
       return;
     }
 
-    var progress = 0;
-    var interval = setInterval(function () {
-      progress += 5;
-      if (bootBar) bootBar.style.width = progress + '%';
-      if (progress >= 100) {
-        clearInterval(interval);
-        dismissPreloader();
-      }
-    }, 100);
-
-    function dismissPreloader() {
-      clearInterval(interval);
-      bootScreen.classList.add('dismissed');
-      sessionStorage.setItem('tdos_booted', 'true');
+    let dismissed = false;
+    function dismissBoot() {
+      if (dismissed) return;
+      dismissed = true;
+      safeSetSession('td_boot_seen', '1');
+      bootScreen.classList.add('hidden');
+      bootScreen.setAttribute('aria-hidden', 'true');
+      document.removeEventListener('keydown', onBootKey);
     }
 
-    // Skip on click or any keypress
-    document.addEventListener('keydown', function onKey() {
-      dismissPreloader();
-      document.removeEventListener('keydown', onKey);
-    }, { once: true });
-
-    bootScreen.addEventListener('click', dismissPreloader, { once: true });
-  }
-
-  /* ==========================================================================
-     05. HERO TYPEWRITER, IST CLOCK & CANVAS
-     ========================================================================== */
-
-  function initTypewriter() {
-    var el = document.getElementById('typewriter');
-    if (!el) return;
-
-    var phrases = [
-      "Flutter & Full-Stack Developer",
-      "Software Engineer",
-      "AI Product Builder (Gemini / Groq)",
-      "Problem Solver (350+ DSA in C++)"
-    ];
-    var phraseIdx = 0;
-    var charIdx = 0;
-    var isDeleting = false;
-
-    function type() {
-      var current = phrases[phraseIdx];
-      if (isDeleting) {
-        charIdx--;
-        el.textContent = current.substring(0, charIdx);
-      } else {
-        charIdx++;
-        el.textContent = current.substring(0, charIdx);
-      }
-
-      var speed = isDeleting ? 40 : 80;
-      if (!isDeleting && charIdx === current.length) {
-        speed = 2000;
-        isDeleting = true;
-      } else if (isDeleting && charIdx === 0) {
-        isDeleting = false;
-        phraseIdx = (phraseIdx + 1) % phrases.length;
-        speed = 400;
-      }
-      setTimeout(type, speed);
-    }
-    type();
-  }
-
-  function initLiveClock() {
-    var clockEl = document.getElementById('hero-clock');
-    if (!clockEl) return;
-
-    function update() {
-      try {
-        var now = new Date();
-        clockEl.textContent = now.toLocaleTimeString('en-US', {
-          timeZone: 'Asia/Kolkata',
-          hour12: false
-        }) + " IST";
-      } catch (e) {
-        clockEl.textContent = new Date().toLocaleTimeString() + " IST";
-      }
-    }
-    update();
-    setInterval(update, 1000);
-  }
-
-  function initHeroCanvas() {
-    var canvas = document.getElementById('hero-canvas');
-    if (!canvas) return;
-    var ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    function resize() {
-      canvas.width = canvas.parentElement.offsetWidth || 400;
-      canvas.height = canvas.parentElement.offsetHeight || 280;
-    }
-    resize();
-    window.addEventListener('resize', resize);
-
-    var nodes = [];
-    var numNodes = 28;
-    for (var i = 0; i < numNodes; i++) {
-      nodes.push({
-        x: Math.random() * canvas.width,
-        y: Math.random() * canvas.height,
-        vx: (Math.random() - 0.5) * 0.8,
-        vy: (Math.random() - 0.5) * 0.8,
-        radius: Math.random() * 2 + 1.5
-      });
+    function onBootKey() {
+      dismissBoot();
     }
 
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
+    window.requestAnimationFrame(function () {
+      if (bootFill) bootFill.style.width = '100%';
+    });
 
-      // Draw connections
-      for (var a = 0; a < nodes.length; a++) {
-        for (var b = a + 1; b < nodes.length; b++) {
-          var dx = nodes[a].x - nodes[b].x;
-          var dy = nodes[a].y - nodes[b].y;
-          var dist = Math.sqrt(dx * dx + dy * dy);
-          if (dist < 100) {
-            ctx.beginPath();
-            ctx.strokeStyle = "rgba(34, 211, 238, " + (1 - dist / 100) * 0.35 + ")";
-            ctx.lineWidth = 1;
-            ctx.moveTo(nodes[a].x, nodes[a].y);
-            ctx.lineTo(nodes[b].x, nodes[b].y);
-            ctx.stroke();
-          }
-        }
-      }
+    bootScreen.addEventListener('click', dismissBoot);
+    document.addEventListener('keydown', onBootKey);
+    window.setTimeout(dismissBoot, 2500);
+  })();
 
-      // Draw and update nodes
-      nodes.forEach(function (n) {
-        ctx.beginPath();
-        ctx.arc(n.x, n.y, n.radius, 0, Math.PI * 2);
-        ctx.fillStyle = "#22D3EE";
-        ctx.shadowColor = "#22D3EE";
-        ctx.shadowBlur = 6;
-        ctx.fill();
+  /* =========================================================
+     NAVBAR, MOBILE MENU & SCROLL PROGRESS
+     ========================================================= */
+  (function initNavAndScroll() {
+    const progressFill = document.getElementById('scroll-progress-fill');
+    const hamburger = document.getElementById('nav-hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    const navLogo = document.getElementById('nav-logo');
 
-        n.x += n.vx;
-        n.y += n.vy;
-
-        if (n.x < 0 || n.x > canvas.width) n.vx *= -1;
-        if (n.y < 0 || n.y > canvas.height) n.vy *= -1;
-      });
-
-      requestAnimationFrame(animate);
+    function updateProgress() {
+      if (!progressFill) return;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressFill.style.width = pct.toFixed(2) + '%';
     }
-    animate();
-  }
 
-  /* ==========================================================================
-     06. NAVBAR, SCROLL SPY & SCROLL PROGRESS
-     ========================================================================== */
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    window.addEventListener('resize', updateProgress, { passive: true });
+    updateProgress();
 
-  function initNavigation() {
-    var progressEl = document.getElementById('scroll-progress');
-    var hamburger = document.getElementById('nav-hamburger');
-    var navMenu = document.getElementById('nav-menu');
-    var navLinks = document.querySelectorAll('.nav-link');
-    var logo = document.getElementById('nav-logo');
-
-    // Scroll Progress
-    window.addEventListener('scroll', function () {
-      var h = document.documentElement;
-      var max = h.scrollHeight - h.clientHeight;
-      var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
-      if (progressEl) progressEl.style.width = pct + '%';
-    }, { passive: true });
-
-    // Hamburger Mobile Toggle
     if (hamburger && navMenu) {
       hamburger.addEventListener('click', function () {
-        var isOpen = navMenu.classList.toggle('open');
+        const isOpen = navMenu.classList.toggle('open');
         hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
 
-      navLinks.forEach(function (link) {
+      navMenu.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', function () {
           navMenu.classList.remove('open');
-          if (hamburger) hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.setAttribute('aria-expanded', 'false');
         });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+          navMenu.classList.remove('open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          hamburger.focus();
+        }
       });
     }
 
-    // ScrollSpy for Active Section Nav Links
-    var sections = document.querySelectorAll('section[id]');
-    if ('IntersectionObserver' in window) {
-      var spyObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            var id = entry.target.getAttribute('id');
-            navLinks.forEach(function (link) {
-              var href = link.getAttribute('href');
-              if (href === '#' + id) {
-                link.classList.add('active');
-              } else {
-                link.classList.remove('active');
-              }
-            });
-          }
-        });
-      }, { threshold: 0.2 });
-
-      sections.forEach(function (sec) { spyObserver.observe(sec); });
-    }
-
-    // Logo Clicker Easter Egg (5 clicks)
-    var logoClicks = 0;
-    if (logo) {
-      logo.addEventListener('click', function () {
-        logoClicks++;
+    if (navLogo) {
+      navLogo.addEventListener('click', function () {
+        logoClicks += 1;
         if (logoClicks >= 5) {
-          unlockFlag('logo_clicker', 'System Architect: Clicked TD//DEV 5 times!');
+          unlockFlag('logo');
         }
       });
     }
-  }
+  })();
 
-  /* ==========================================================================
-     07. REVEAL ANIMATIONS & STAT COUNTERS
-     ========================================================================== */
+  /* =========================================================
+     LIVE IST CLOCK
+     ========================================================= */
+  (function initISTClock() {
+    const clockEl = document.getElementById('ist-clock');
+    if (!clockEl) return;
 
-  function initRevealObserver() {
-    var reveals = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1 });
+    const formatter = new Intl.DateTimeFormat('en-IN', {
+      timeZone: 'Asia/Kolkata',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false
+    });
 
-      reveals.forEach(function (el) { io.observe(el); });
-    } else {
-      reveals.forEach(function (el) { el.classList.add('in'); });
+    function tick() {
+      clockEl.textContent = formatter.format(new Date()) + ' IST';
     }
 
-    // Section Explorer Easter Egg (Tracking visited sections)
-    var visitedSections = new Set();
-    var allSections = document.querySelectorAll('section[id]');
-    if ('IntersectionObserver' in window) {
-      var sectionObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) {
-            visitedSections.add(e.target.id);
-            if (visitedSections.size >= 7) {
-              unlockFlag('section_explorer', 'Dossier Inspector: Visited all 7 sections!');
-            }
-          }
-        });
-      }, { threshold: 0.3 });
-      allSections.forEach(function (s) { sectionObserver.observe(s); });
+    tick();
+    window.setInterval(tick, 1000);
+  })();
+
+  /* =========================================================
+     TYPEWRITER
+     ========================================================= */
+  (function initTypewriter() {
+    const target = document.getElementById('typewriter-text');
+    if (!target) return;
+
+    if (prefersReducedMotion) {
+      target.textContent = TYPEWRITER_ROLES[0];
+      return;
     }
 
-    // Stat Counters
-    var statsBand = document.getElementById('stats-band');
-    var counters = document.querySelectorAll('.stat-counter');
-    var animated = false;
+    let roleIdx = 0;
+    let charIdx = TYPEWRITER_ROLES[0].length;
+    let deleting = false;
 
-    function animateCounters() {
-      if (animated) return;
-      animated = true;
-      counters.forEach(function (c) {
-        var target = parseInt(c.dataset.target, 10) || 0;
-        var suffix = c.dataset.suffix || '';
-        var current = 0;
-        var step = Math.max(1, Math.ceil(target / 40));
-        var timer = setInterval(function () {
-          current += step;
-          if (current >= target) {
-            current = target;
-            clearInterval(timer);
-          }
-          c.textContent = current + suffix;
-        }, 30);
-      });
-    }
-
-    if (statsBand && 'IntersectionObserver' in window) {
-      var statsIo = new IntersectionObserver(function (entries) {
-        if (entries[0].isIntersecting) {
-          animateCounters();
-          statsIo.unobserve(statsBand);
+    function step() {
+      const current = TYPEWRITER_ROLES[roleIdx];
+      if (!deleting) {
+        if (charIdx < current.length) {
+          charIdx += 1;
+          target.textContent = current.slice(0, charIdx);
+          window.setTimeout(step, 55);
+        } else {
+          deleting = true;
+          window.setTimeout(step, 1800);
         }
-      }, { threshold: 0.2 });
-      statsIo.observe(statsBand);
-    } else {
-      animateCounters();
+      } else {
+        if (charIdx > 0) {
+          charIdx -= 1;
+          target.textContent = current.slice(0, charIdx);
+          window.setTimeout(step, 32);
+        } else {
+          deleting = false;
+          roleIdx = (roleIdx + 1) % TYPEWRITER_ROLES.length;
+          window.setTimeout(step, 350);
+        }
+      }
     }
-  }
 
-  /* ==========================================================================
-     08. RENDER CAPABILITY MATRIX (SKILLS)
-     ========================================================================== */
+    window.setTimeout(step, 1800);
+  })();
 
+  /* =========================================================
+     STATS COUNT-UP & REVEAL ON SCROLL
+     ========================================================= */
+  (function initObservers() {
+    const reveals = document.querySelectorAll('.reveal');
+    const statValues = document.querySelectorAll('.stat-value[data-target]');
+    const sections = ['about', 'experience', 'skills', 'projects', 'certs', 'contact'];
+
+    function animateStat(el) {
+      if (el.dataset.counted === '1') return;
+      el.dataset.counted = '1';
+      const target = Number(el.dataset.target);
+      const suffix = el.dataset.suffix || '';
+      if (prefersReducedMotion || !target) {
+        el.textContent = target + suffix;
+        return;
+      }
+      const duration = 900;
+      const start = performance.now();
+      function frame(now) {
+        const progress = Math.min(1, (now - start) / duration);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(eased * target) + suffix;
+        if (progress < 1) {
+          window.requestAnimationFrame(frame);
+        } else {
+          el.textContent = target + suffix;
+        }
+      }
+      window.requestAnimationFrame(frame);
+    }
+
+    if (typeof window.IntersectionObserver !== 'function') {
+      reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      statValues.forEach(animateStat);
+      return;
+    }
+
+    const revealObserver = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        entry.target.querySelectorAll('.stat-value[data-target]').forEach(animateStat);
+        obs.unobserve(entry.target);
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(function (el) { revealObserver.observe(el); });
+
+    const sectionObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        if (id && !visitedSections.has(id)) {
+          visitedSections.add(id);
+          if (visitedSections.size === sections.length) {
+            unlockFlag('sections');
+          }
+        }
+      });
+    }, { threshold: 0.25 });
+
+    sections.forEach(function (id) {
+      const node = document.getElementById(id);
+      if (node) sectionObserver.observe(node);
+    });
+  })();
+
+  /* =========================================================
+     RENDER SKILLS, PROJECTS & CERTS
+     ========================================================= */
   function renderSkills() {
-    var grid = document.getElementById('matrix-grid');
+    const grid = document.getElementById('skills-grid');
     if (!grid) return;
+    grid.innerHTML = '';
 
-    var html = '';
-    SKILLS_DATA.forEach(function (cat) {
-      html += '<div class="matrix-card">';
-      html += '  <div class="matrix-card-head">';
-      html += '    <span class="matrix-code">' + cat.code + '</span>';
-      html += '    <h3 class="matrix-title">' + cat.title + '</h3>';
-      html += '    <span class="matrix-count">' + cat.skills.length + ' ITEMS</span>';
-      html += '  </div>';
-      html += '  <div class="matrix-pills">';
-      cat.skills.forEach(function (sk) {
-        var tooltip = 'USED IN: ' + sk.projects.join(', ');
-        html += '<span class="skill-pill" tabindex="0" data-tooltip="' + tooltip + '">' + sk.name + '</span>';
+    SKILLS_DATA.forEach(function (group) {
+      const card = document.createElement('div');
+      card.className = 'card reveal is-visible';
+
+      const head = document.createElement('p');
+      head.className = 'skill-card-head';
+      head.textContent = group.header;
+
+      const list = document.createElement('div');
+      list.className = 'chip-list';
+
+      group.items.forEach(function (skill) {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'chip skill-chip';
+        chip.textContent = skill.name;
+
+        const tooltip = document.createElement('span');
+        tooltip.className = 'skill-tooltip';
+        tooltip.setAttribute('role', 'tooltip');
+        tooltip.textContent = 'USED IN: ' + skill.projects;
+
+        chip.appendChild(tooltip);
+        list.appendChild(chip);
       });
-      html += '  </div>';
-      html += '</div>';
+
+      card.appendChild(head);
+      card.appendChild(list);
+      grid.appendChild(card);
     });
-    grid.innerHTML = html;
   }
 
-  /* ==========================================================================
-     09. RENDER PROJECTS (CASE FILES) & MODAL & REPOS
-     ========================================================================== */
+  function getOrderedProjects() {
+    const roleCfg = ROLES_DATA[activeRole] || ROLES_DATA.flutter;
+    const priority = roleCfg.priorityTags;
 
-  function renderProjects() {
-    var grid = document.getElementById('projects-grid');
+    return PROJECTS_DATA.slice().sort(function (a, b) {
+      const aRank = Math.min.apply(null, a.tags.map(function (t) {
+        const idx = priority.indexOf(t);
+        return idx === -1 ? 99 : idx;
+      }));
+      const bRank = Math.min.apply(null, b.tags.map(function (t) {
+        const idx = priority.indexOf(t);
+        return idx === -1 ? 99 : idx;
+      }));
+      if (aRank !== bRank) return aRank - bRank;
+      return PROJECTS_DATA.indexOf(a) - PROJECTS_DATA.indexOf(b);
+    });
+  }
+
+  function getFilteredProjects() {
+    const ordered = getOrderedProjects();
+    if (activeFilter === 'all') return ordered;
+    return ordered.filter(function (p) {
+      return p.tags.indexOf(activeFilter) !== -1;
+    });
+  }
+
+  function updateFilterLabels(count) {
+    const buttons = document.querySelectorAll('#project-filters .filter-chip');
+    buttons.forEach(function (btn) {
+      const filterId = btn.dataset.filter;
+      const meta = FILTER_LABELS.find(function (f) { return f.id === filterId; });
+      const baseLabel = meta ? meta.label : filterId;
+      const isActive = filterId === activeFilter;
+
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+      btn.textContent = isActive ? baseLabel + ' · ' + count : baseLabel;
+    });
+  }
+
+  function renderProjects(animate) {
+    const grid = document.getElementById('projects-grid');
     if (!grid) return;
 
-    var html = '';
-    PROJECTS_DATA.forEach(function (p) {
-      html += '<article class="proj-card" data-cat="' + p.cat + '" data-id="' + p.id + '">';
-      html += '  <div class="proj-header">';
-      html += '    <span class="proj-case-num">' + p.id + '</span>';
-      html += '    <span class="proj-chip">' + p.catLabel + '</span>';
-      html += '  </div>';
-      html += '  <div class="proj-banner">';
-      html +=      p.iconSvg;
-      html += '  </div>';
-      html += '  <h3 class="proj-title">' + p.title + '</h3>';
-      html += '  <p class="proj-desc">' + p.shortDesc + '</p>';
-      html += '  <div class="proj-stack-chips">';
-      p.stack.forEach(function (st) {
-        html += '<span class="stack-chip">' + st + '</span>';
-      });
-      html += '  </div>';
-      html += '  <div class="proj-actions">';
-      html += '    <button class="proj-btn report" data-report="' + p.id + '">View Report →</button>';
-      html += '    <a href="' + p.githubUrl + '" target="_blank" rel="noopener" class="proj-btn github">GitHub ↗</a>';
-      if (p.demoUrl) {
-        html += '    <a href="' + p.demoUrl + '" target="_blank" rel="noopener" class="proj-btn github">Live Demo ↗</a>';
-      }
-      html += '  </div>';
-      html += '</article>';
-    });
-    grid.innerHTML = html;
+    const list = getFilteredProjects();
+    updateFilterLabels(list.length);
 
-    // Repos Chips render
-    var reposGrid = document.getElementById('repo-chips-grid');
-    if (reposGrid) {
-      var rHtml = '';
-      GITHUB_REPOS.forEach(function (r) {
-        rHtml += '<a href="https://github.com/tanujdarokar/' + r.name + '" target="_blank" rel="noopener" class="repo-chip-card">';
-        rHtml += '  <span class="repo-title">' + r.name + ' ↗</span>';
-        rHtml += '  <span class="repo-desc">' + r.desc + '</span>';
-        rHtml += '  <span class="repo-lang">// ' + r.lang + '</span>';
-        rHtml += '</a>';
+    const commit = function () {
+      grid.innerHTML = '';
+      list.forEach(function (proj) {
+        const card = document.createElement('article');
+        card.className = 'card project-card';
+
+        const band = document.createElement('div');
+        band.className = 'project-band';
+        const caseSpan = document.createElement('span');
+        caseSpan.className = 'project-case';
+        caseSpan.textContent = proj.categoryLabel;
+        band.appendChild(caseSpan);
+
+        const body = document.createElement('div');
+        body.className = 'project-body';
+
+        const title = document.createElement('h3');
+        title.className = 'project-title';
+        title.textContent = proj.title;
+
+        const desc = document.createElement('p');
+        desc.className = 'project-desc';
+        desc.textContent = proj.description;
+
+        const stackList = document.createElement('div');
+        stackList.className = 'chip-list';
+        proj.stack.forEach(function (tech) {
+          const c = document.createElement('span');
+          c.className = 'chip';
+          c.textContent = tech;
+          stackList.appendChild(c);
+        });
+
+        const actions = document.createElement('div');
+        actions.className = 'project-actions';
+
+        const reportBtn = document.createElement('button');
+        reportBtn.type = 'button';
+        reportBtn.className = 'btn btn-primary report-btn';
+        reportBtn.dataset.projectId = proj.id;
+        reportBtn.textContent = 'View Report';
+
+        const ghLink = document.createElement('a');
+        ghLink.href = proj.githubUrl;
+        ghLink.target = '_blank';
+        ghLink.rel = 'noopener noreferrer';
+        ghLink.className = 'btn btn-secondary';
+        ghLink.textContent = 'GitHub';
+
+        const demoLink = document.createElement('a');
+        demoLink.href = proj.demoUrl;
+        demoLink.target = '_blank';
+        demoLink.rel = 'noopener noreferrer';
+        demoLink.className = 'btn btn-secondary';
+        demoLink.textContent = 'Live Demo';
+
+        actions.appendChild(reportBtn);
+        actions.appendChild(ghLink);
+        actions.appendChild(demoLink);
+
+        body.appendChild(title);
+        body.appendChild(desc);
+        body.appendChild(stackList);
+        body.appendChild(actions);
+
+        card.appendChild(band);
+        card.appendChild(body);
+        grid.appendChild(card);
       });
-      reposGrid.innerHTML = rHtml;
+    };
+
+    if (animate && !prefersReducedMotion && grid.children.length > 0) {
+      Array.from(grid.children).forEach(function (c) {
+        c.classList.add('filtering-out');
+      });
+      window.setTimeout(commit, 150);
+    } else {
+      commit();
+    }
+  }
+
+  function renderCerts() {
+    const grid = document.getElementById('certs-grid');
+    if (!grid) return;
+    grid.innerHTML = '';
+
+    const sections = [
+      { title: 'CERTIFICATIONS', rows: CERTS_DATA.certifications },
+      { title: 'SCOREBOARD', rows: CERTS_DATA.scoreboard }
+    ];
+
+    sections.forEach(function (sec) {
+      const card = document.createElement('div');
+      card.className = 'card reveal is-visible';
+
+      const head = document.createElement('h3');
+      head.className = 'card-mono-label';
+      head.textContent = sec.title;
+      card.appendChild(head);
+
+      sec.rows.forEach(function (r) {
+        const row = document.createElement('div');
+        row.className = 'kv-row';
+
+        const keyEl = document.createElement('span');
+        keyEl.className = 'kv-key';
+        keyEl.textContent = r.key;
+
+        const valEl = document.createElement('span');
+        valEl.className = 'kv-val';
+        valEl.textContent = r.value;
+
+        row.appendChild(keyEl);
+        row.appendChild(valEl);
+        card.appendChild(row);
+      });
+
+      grid.appendChild(card);
+    });
+  }
+
+  renderSkills();
+  renderCerts();
+
+  /* =========================================================
+     ROLE SWITCHER & FILTER CHIPS
+     ========================================================= */
+  (function initRoleAndFilters() {
+    const taglineEl = document.getElementById('hero-tagline');
+    const resumeBtn = document.getElementById('nav-resume-btn');
+    const roleBtns = document.querySelectorAll('.role-chip');
+    const filterContainer = document.getElementById('project-filters');
+
+    function applyRole(roleKey, persist) {
+      if (!ROLES_DATA[roleKey]) return;
+      activeRole = roleKey;
+      const cfg = ROLES_DATA[roleKey];
+
+      if (taglineEl) taglineEl.textContent = cfg.tagline;
+      if (resumeBtn) resumeBtn.setAttribute('href', cfg.resumeUrl);
+
+      roleBtns.forEach(function (btn) {
+        const isMatch = btn.dataset.role === roleKey;
+        btn.classList.toggle('active', isMatch);
+        btn.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+      });
+
+      if (persist) {
+        safeSetSession('td_active_role', roleKey);
+      }
+
+      renderProjects(true);
     }
 
-    initProjectFilters();
-    initProjectModal();
-  }
+    const savedRole = safeGetSession('td_active_role');
+    if (savedRole && ROLES_DATA[savedRole]) {
+      activeRole = savedRole;
+    }
 
-  function initProjectFilters() {
-    var buttons = document.querySelectorAll('.filter-btn');
-    var cards = document.querySelectorAll('.proj-card');
-    var clickedFilters = new Set();
+    applyRole(activeRole, false);
 
-    buttons.forEach(function (btn) {
+    roleBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
-        var cat = btn.dataset.filter;
-        clickedFilters.add(cat);
-
-        buttons.forEach(function (b) {
-          var isSel = (b === btn);
-          b.classList.toggle('active', isSel);
-          b.setAttribute('aria-pressed', isSel ? 'true' : 'false');
-        });
-
-        cards.forEach(function (c) {
-          if (cat === 'all' || c.dataset.cat === cat) {
-            c.hidden = false;
-          } else {
-            c.hidden = true;
-          }
-        });
-
-        // Filter Pro Easter Egg check
-        if (clickedFilters.size >= 4) {
-          unlockFlag('filter_pro', 'Filter Specialist: Tested all project filters!');
-        }
+        applyRole(btn.dataset.role, true);
       });
     });
-  }
 
-  function initProjectModal() {
-    var modal = document.getElementById('project-modal');
-    var modalCaseNum = document.getElementById('modal-case-num');
-    var modalTitle = document.getElementById('modal-title');
-    var modalBody = document.getElementById('modal-body');
-    var modalFooter = document.getElementById('modal-footer');
-    var closeBtn = document.getElementById('modal-close');
+    if (filterContainer) {
+      filterContainer.addEventListener('click', function (e) {
+        const btn = e.target.closest('.filter-chip');
+        if (!btn) return;
+        const filter = btn.dataset.filter;
+        if (!filter) return;
+        activeFilter = filter;
+        usedFilters.add(filter);
+        if (usedFilters.size >= FILTER_LABELS.length) {
+          unlockFlag('filters');
+        }
+        renderProjects(true);
+      });
+    }
+  })();
 
-    if (!modal) return;
+  /* =========================================================
+     ACCESSIBLE PROJECT REPORT MODAL
+     ========================================================= */
+  (function initProjectModal() {
+    const modal = document.getElementById('project-modal');
+    const panel = modal ? modal.querySelector('.modal-panel') : null;
+    const closeBtn = document.getElementById('modal-close-btn');
+    const projectsGrid = document.getElementById('projects-grid');
 
-    document.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-report]');
-      if (btn) {
-        var id = btn.dataset.report;
-        var proj = PROJECTS_DATA.find(function (p) { return p.id === id; });
-        if (proj) openModal(proj);
-      }
-    });
+    if (!modal || !panel || !closeBtn || !projectsGrid) return;
 
-    function openModal(p) {
-      if (modalCaseNum) modalCaseNum.textContent = p.id;
-      if (modalTitle) modalTitle.textContent = p.title;
+    function getFocusable(container) {
+      return Array.from(
+        container.querySelectorAll('a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])')
+      );
+    }
 
-      var bHtml = '';
-      bHtml += '<div><h4 class="modal-section-h4">// PROBLEM STATEMENT</h4><p>' + p.problem + '</p></div>';
-      bHtml += '<div><h4 class="modal-section-h4">// ARCHITECTURAL SOLUTION</h4><p>' + p.solution + '</p></div>';
-      bHtml += '<div><h4 class="modal-section-h4">// KEY OUTCOMES & METRICS</h4><p>' + p.outcome + '</p></div>';
-      bHtml += '<div><h4 class="modal-section-h4">// TECH STACK UTILIZED</h4><div class="proj-stack-chips">';
-      p.stack.forEach(function (s) { bHtml += '<span class="stack-chip">' + s + '</span>'; });
-      bHtml += '</div></div>';
-      if (modalBody) modalBody.innerHTML = bHtml;
+    function openModal(projectId, triggerEl) {
+      const proj = PROJECTS_DATA.find(function (p) { return p.id === projectId; });
+      if (!proj) return;
 
-      var fHtml = '<a href="' + p.githubUrl + '" target="_blank" rel="noopener" class="btn btn-primary">Open GitHub Repository ↗</a>';
-      if (modalFooter) modalFooter.innerHTML = fHtml;
+      lastModalTrigger = triggerEl || document.activeElement;
+      document.getElementById('modal-case-id').textContent = proj.categoryLabel;
+      document.getElementById('modal-title').textContent = proj.title;
+      document.getElementById('modal-problem').textContent = proj.problem;
+      document.getElementById('modal-solution').textContent = proj.solution;
+      document.getElementById('modal-outcome').textContent = proj.outcome;
+
+      const stackWrap = document.getElementById('modal-stack');
+      stackWrap.innerHTML = '';
+      proj.stack.forEach(function (tech) {
+        const c = document.createElement('span');
+        c.className = 'chip';
+        c.textContent = tech;
+        stackWrap.appendChild(c);
+      });
+
+      document.getElementById('modal-github-link').setAttribute('href', proj.githubUrl);
+      document.getElementById('modal-demo-link').setAttribute('href', proj.demoUrl);
 
       modal.hidden = false;
+      closeBtn.focus();
     }
 
     function closeModal() {
       modal.hidden = true;
+      if (lastModalTrigger && typeof lastModalTrigger.focus === 'function') {
+        lastModalTrigger.focus();
+      }
+      lastModalTrigger = null;
     }
 
-    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    projectsGrid.addEventListener('click', function (e) {
+      const btn = e.target.closest('.report-btn');
+      if (!btn) return;
+      openModal(btn.dataset.projectId, btn);
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+
     modal.addEventListener('click', function (e) {
       if (e.target === modal) closeModal();
     });
 
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !modal.hidden) closeModal();
+    modal.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const focusables = getFocusable(panel);
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     });
-  }
+  })();
 
-  /* ==========================================================================
-     10. RENDER TIMELINE, SCOREBOARD & CERTS
-     ========================================================================== */
+  /* =========================================================
+     CONTACT TERMINAL TYPE-IN, COPY EMAIL & FORM
+     ========================================================= */
+  (function initContactSection() {
+    const cmdEl = document.getElementById('contact-term-cmd');
+    const copyBtn = document.getElementById('copy-email-btn');
+    const form = document.getElementById('contact-form');
+    const statusEl = document.getElementById('form-status');
 
-  function renderTimeline() {
-    var wrap = document.getElementById('timeline-wrap');
-    if (!wrap) return;
+    if (cmdEl && !prefersReducedMotion) {
+      const fullCmd = 'tanuj@dev:~$ ./contact --list';
+      cmdEl.textContent = '';
+      let i = 0;
+      const timer = window.setInterval(function () {
+        i += 1;
+        cmdEl.textContent = fullCmd.slice(0, i);
+        if (i >= fullCmd.length) window.clearInterval(timer);
+      }, 36);
+    }
 
-    var html = '';
-    TIMELINE_DATA.forEach(function (t) {
-      html += '<div class="timeline-item">';
-      html += '  <div class="timeline-node"></div>';
-      html += '  <div class="timeline-header">';
-      html += '    <span class="timeline-date">' + t.date + '</span>';
-      html += '    <span class="timeline-badge">' + t.badge + '</span>';
-      html += '  </div>';
-      html += '  <h3 class="timeline-title">' + t.title + '</h3>';
-      html += '  <p class="timeline-desc">' + t.desc + '</p>';
-      html += '  <span class="timeline-logpath">' + t.logPath + '</span>';
-      html += '</div>';
-    });
-    wrap.innerHTML = html;
-  }
-
-  function renderScoreboard() {
-    var body = document.getElementById('scoreboard-body');
-    if (!body) return;
-
-    var html = '';
-    SCOREBOARD_DATA.forEach(function (row) {
-      html += '<tr>';
-      html += '  <td class="pos-cell">' + row.pos + '</td>';
-      html += '  <td>' + row.result + '</td>';
-      html += '  <td><strong>' + row.event + '</strong></td>';
-      html += '  <td>' + row.venue + '</td>';
-      html += '  <td>' + row.year + '</td>';
-      html += '</tr>';
-    });
-    body.innerHTML = html;
-  }
-
-  function renderCerts() {
-    var grid = document.getElementById('certs-grid');
-    if (!grid) return;
-
-    var html = '';
-    CERTS_DATA.forEach(function (c) {
-      html += '<div class="cert-card">';
-      html += '  <div class="cert-header">';
-      html += '    <span class="cert-code">' + c.code + '</span>';
-      html += '    <span class="chip green">VERIFIED</span>';
-      html += '  </div>';
-      html += '  <h3 class="cert-title">' + c.title + '</h3>';
-      html += '  <span class="cert-issuer">ISSUED BY: ' + c.issuer + '</span>';
-      html += '  <a href="' + c.verifyUrl + '" target="_blank" rel="noopener" class="cert-verify">Verify Credential ↗</a>';
-      html += '</div>';
-    });
-    grid.innerHTML = html;
-  }
-
-  /* ==========================================================================
-     11. CONTACT COPY EMAIL & FORM VALIDATION
-     ========================================================================== */
-
-  function initContactForm() {
-    var copyBtn = document.getElementById('copy-email-btn');
     if (copyBtn) {
       copyBtn.addEventListener('click', function () {
-        var email = "tanujdarokar777@gmail.com";
-        navigator.clipboard.writeText(email).then(function () {
-          showToast("Copied tanujdarokar777@gmail.com to clipboard!");
-          unlockFlag('contact_sync', 'Communication Link: Copied email address!');
-        }).catch(function () {
-          showToast("Email: tanujdarokar777@gmail.com");
-        });
+        const email = 'tanujdarokar777@gmail.com';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).catch(function () { /* fallback ignored */ });
+        }
+        showToast('Copied ' + email);
+        unlockFlag('email');
       });
     }
 
-    var form = document.getElementById('contact-form');
-    if (form) {
+    if (form && statusEl) {
       form.addEventListener('submit', function (e) {
-        var name = document.getElementById('form-name').value;
-        var email = document.getElementById('form-email').value;
-        var msg = document.getElementById('form-message').value;
+        e.preventDefault();
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const message = document.getElementById('contact-message').value.trim();
 
-        if (!name || !email || !msg) {
-          e.preventDefault();
-          showToast("Please complete all required fields.");
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!name || !emailPattern.test(email) || message.length < 4) {
+          statusEl.className = 'form-status error';
+          statusEl.textContent = 'Please enter a valid name, email address, and message.';
           return;
         }
-        showToast("Opening mail client to dispatch message...");
+
+        const subject = encodeURIComponent('Portfolio inquiry from ' + name);
+        const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+        window.location.href = 'mailto:tanujdarokar777@gmail.com?subject=' + subject + '&body=' + body;
+
+        statusEl.className = 'form-status';
+        statusEl.textContent = 'Message prepared in your email client. Thank you for reaching out!';
+        showToast('Opening mail client...');
+        form.reset();
       });
     }
-  }
+  })();
 
-  /* ==========================================================================
-     12. INTERACTIVE TERMINAL SHELL OVERLAY (PRESS ~ KEY)
-     ========================================================================== */
+  /* =========================================================
+     HIDDEN TERMINAL SHELL & KONAMI CODE
+     ========================================================= */
+  (function initShellAndKonami() {
+    const shell = document.getElementById('shell-overlay');
+    const output = document.getElementById('shell-output');
+    const form = document.getElementById('shell-form');
+    const input = document.getElementById('shell-input');
+    const closeBtn = document.getElementById('shell-close-btn');
+    const footerTrigger = document.getElementById('footer-shell-btn');
 
-  function initTerminalShell() {
-    var overlay = document.getElementById('terminal-overlay');
-    var screen = document.getElementById('term-screen');
-    var input = document.getElementById('term-input');
-    var closeBtn = document.getElementById('term-close-btn');
+    if (!shell || !output || !form || !input || !closeBtn) return;
 
-    var triggers = [
-      document.getElementById('nav-shell-btn'),
-      document.getElementById('hero-shell-trigger'),
-      document.getElementById('footer-shell-btn')
-    ];
+    function appendLine(text, isCmd) {
+      const p = document.createElement('p');
+      if (isCmd) p.className = 'shell-cmd-echo';
+      p.textContent = text;
+      output.appendChild(p);
+      output.scrollTop = output.scrollHeight;
+    }
 
-    function openShell() {
-      if (!overlay) return;
-      overlay.hidden = false;
-      if (input) input.focus();
-      unlockFlag('shell_master', 'CLI Master: Opened terminal shell!');
+    function openShell(trigger) {
+      lastShellTrigger = trigger || document.activeElement;
+      shell.hidden = false;
+      if (output.children.length === 0) {
+        appendLine('TD//DEV interactive shell. Type "help" for available commands.', false);
+      }
+      input.focus();
+      unlockFlag('shell');
     }
 
     function closeShell() {
-      if (!overlay) return;
-      overlay.hidden = true;
+      shell.hidden = true;
+      if (lastShellTrigger && typeof lastShellTrigger.focus === 'function') {
+        lastShellTrigger.focus();
+      }
+      lastShellTrigger = null;
     }
 
-    triggers.forEach(function (btn) {
-      if (btn) btn.addEventListener('click', openShell);
-    });
-
-    if (closeBtn) closeBtn.addEventListener('click', closeShell);
-
-    // Global Key Listener for `~` (backtick or tilde)
-    document.addEventListener('keydown', function (e) {
-      if (e.key === '`' || e.key === '~') {
-        e.preventDefault();
-        if (overlay && overlay.hidden) {
-          openShell();
-        } else {
-          closeShell();
-        }
-      }
-    });
-
-    if (!input || !screen) return;
-
-    input.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') {
-        var cmd = input.value.trim().toLowerCase();
-        input.value = '';
-        executeCommand(cmd);
-      }
-    });
-
-    function printLine(text, className) {
-      var div = document.createElement('div');
-      div.className = 'term-line ' + (className || '');
-      div.textContent = text;
-      screen.appendChild(div);
-      screen.scrollTop = screen.scrollHeight;
-    }
-
-    function executeCommand(cmd) {
-      printLine("td-os@guest:~$ " + cmd, "prompt-echo");
+    function runCommand(raw) {
+      const cmd = raw.trim().toLowerCase();
+      appendLine('tanuj@dev:~$ ' + raw, true);
       if (!cmd) return;
 
       switch (cmd) {
         case 'help':
-          printLine("AVAILABLE COMMANDS:");
-          printLine("  whoami      — Display profile overview");
-          printLine("  skills      — List core technical skills");
-          printLine("  projects    — View featured case files");
-          printLine("  timeline    — Display education & milestones");
-          printLine("  certs       — View credentials");
-          printLine("  contact     — Output direct contact info");
-          printLine("  flags       — Check collected easter egg flags");
-          printLine("  matrix      — Render system ASCII matrix animation");
-          printLine("  clear       — Clear terminal screen");
-          printLine("  exit / quit — Close CLI terminal shell");
+          appendLine('Commands: help, whoami, skills, projects, experience, contact, resume, clear, exit', false);
           break;
-
         case 'whoami':
-          printLine("Tanuj Darokar — Flutter & Full-Stack Developer | Software Engineer");
-          printLine("B.Tech CSE at Parul University (2023 - 2027) · 350+ DSA problems solved in C++.");
-          printLine("Base: Pandhurna, MP, India · Open to relocation.");
+          appendLine('Tanuj Darokar — Flutter & Full-Stack Developer | B.Tech CSE (Parul University) | Web Developer Intern @ Zidio Development', false);
           break;
-
         case 'skills':
-          printLine("CAPABILITIES:");
-          printLine("• Languages & UI: Flutter, Dart, React.js, C++, JS, HTML/CSS");
-          printLine("• Backend & DB: Node.js, Express, MongoDB, Firebase, REST APIs");
-          printLine("• AI Platforms: Gemini API, Groq API, Sentence Transformers");
+          SKILLS_DATA.forEach(function (g) {
+            appendLine(g.header + ': ' + g.items.map(function (i) { return i.name; }).join(', '), false);
+          });
           break;
-
         case 'projects':
-          printLine("CASE FILES:");
           PROJECTS_DATA.forEach(function (p) {
-            printLine("  [" + p.id + "] " + p.title + " (" + p.catLabel + ") — " + p.stack.join(', '));
+            appendLine(p.id + ' — ' + p.title + ' [' + p.stack.join(', ') + ']', false);
           });
           break;
-
-        case 'timeline':
-          printLine("INCIDENT TIMELINE LOG:");
-          TIMELINE_DATA.forEach(function (t) {
-            printLine("  " + t.date + " " + t.title);
-          });
+        case 'experience':
+          appendLine('Web Developer Intern · Zidio Development · Oct 2026 – Present (Expected Jan 2027) · Node.js, Express.js, MongoDB, React.js', false);
           break;
-
-        case 'certs':
-          printLine("CREDENTIALS:");
-          CERTS_DATA.forEach(function (c) {
-            printLine("  " + c.code + ": " + c.title + " (" + c.issuer + ")");
-          });
-          break;
-
         case 'contact':
-          printLine("CONTACT DISPATCH:");
-          printLine("• Email: tanujdarokar777@gmail.com");
-          printLine("• Phone: +91 86024 06106");
-          printLine("• GitHub: https://github.com/tanujdarokar");
-          printLine("• LinkedIn: https://linkedin.com/in/tanuj-darokar-626292288");
+          appendLine('Email: tanujdarokar777@gmail.com | Phone: +91-8602406106 | Base: Pandhurna, MP, India', false);
           break;
-
-        case 'flags':
-          printLine("EASTER EGG FLAGS: " + unlockedFlags.size + " / " + TOTAL_FLAGS + " UNLOCKED.");
-          if (unlockedFlags.size === TOTAL_FLAGS) {
-            printLine("🏆 CONGRATULATIONS! You unlocked all 6 flags!", "green-text");
-          }
+        case 'resume':
+          appendLine('Active role (' + ROLES_DATA[activeRole].label + '): ' + ROLES_DATA[activeRole].resumeUrl, false);
+          appendLine('All resumes: Tanuj_Darokar_Flutter.pdf, Tanuj_Darokar_Web.pdf, Tanuj_Darokar_SDE.pdf', false);
           break;
-
-        case 'matrix':
-          printLine("INITIALIZING MATRIX VISUALIZATION SYSTEM...", "green-text");
-          printLine("01001000 01000001 01000011 01001011 01000101 01000100", "cyan-text");
-          printLine("SYSTEM NOMINAL // ALL SYSTEMS OPERATIONAL", "green-text");
-          break;
-
-        case 'sudo':
-          printLine("Permission denied: tanuj is the system administrator.", "cyan-text");
-          break;
-
         case 'clear':
-          screen.innerHTML = '';
+          output.innerHTML = '';
           break;
-
         case 'exit':
-        case 'quit':
           closeShell();
           break;
-
         default:
-          printLine("Command not recognized: '" + cmd + "'. Type 'help' for available commands.", "cyan-text");
-          break;
+          appendLine('Unknown command: ' + cmd + '. Type "help" to list commands.', false);
       }
     }
-  }
 
-  /* ==========================================================================
-     13. KONAMI CODE EASTER EGG (UP UP DOWN DOWN LEFT RIGHT LEFT RIGHT B A)
-     ========================================================================== */
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const val = input.value;
+      input.value = '';
+      runCommand(val);
+    });
 
-  function initKonamiCode() {
-    var konamiCode = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
-    var konamiIdx = 0;
+    closeBtn.addEventListener('click', closeShell);
+    if (footerTrigger) {
+      footerTrigger.addEventListener('click', function () {
+        openShell(footerTrigger);
+      });
+    }
+
+    shell.addEventListener('click', function (e) {
+      if (e.target === shell) closeShell();
+    });
+
+    const konamiSeq = [
+      'ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown',
+      'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight',
+      'b', 'a'
+    ];
+    let konamiIdx = 0;
 
     document.addEventListener('keydown', function (e) {
-      var key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
-      var targetKey = konamiCode[konamiIdx].length === 1 ? konamiCode[konamiIdx].toLowerCase() : konamiCode[konamiIdx];
+      const tag = document.activeElement ? document.activeElement.tagName : '';
+      const typing = tag === 'INPUT' || tag === 'TEXTAREA';
 
-      if (key === targetKey) {
-        konamiIdx++;
-        if (konamiIdx === konamiCode.length) {
-          unlockFlag('konami_hacker', 'Hacker Elite: Entered Konami Code!');
-          konamiIdx = 0;
+      if (e.key === 'Escape' && !shell.hidden) {
+        e.preventDefault();
+        closeShell();
+        return;
+      }
+
+      if ((e.key === '~' || e.key === '`') && !typing) {
+        e.preventDefault();
+        if (shell.hidden) {
+          openShell(document.activeElement);
+        } else {
+          closeShell();
         }
-      } else {
-        konamiIdx = 0;
+        return;
+      }
+
+      if (!typing) {
+        const expected = konamiSeq[konamiIdx];
+        const pressed = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+        if (pressed === expected) {
+          konamiIdx += 1;
+          if (konamiIdx === konamiSeq.length) {
+            konamiIdx = 0;
+            unlockFlag('konami');
+          }
+        } else {
+          konamiIdx = pressed === konamiSeq[0] ? 1 : 0;
+        }
       }
     });
-  }
-
-  /* ==========================================================================
-     14. INIT APPLICATION
-     ========================================================================== */
-
-  document.addEventListener('DOMContentLoaded', function () {
-    loadFlags();
-    initPreloader();
-    initTypewriter();
-    initLiveClock();
-    initHeroCanvas();
-    initNavigation();
-    initRevealObserver();
-    renderSkills();
-    renderProjects();
-    renderTimeline();
-    renderScoreboard();
-    renderCerts();
-    initContactForm();
-    initTerminalShell();
-    initKonamiCode();
-  });
-
+  })();
 })();

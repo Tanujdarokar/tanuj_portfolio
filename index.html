@@ -3,596 +3,377 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tanuj Darokar // TD/OS v1.0.26 — Software Engineer</title>
-
-  <!-- SEO & Meta -->
-  <meta name="description" content="Tanuj Darokar — Flutter & Full-Stack Developer, SDE. Experienced in Flutter, React, Node.js, Express, MongoDB & AI integrations. 350+ DSA problems solved.">
-  <meta name="keywords" content="Tanuj Darokar, Flutter Developer, Full Stack Developer, Software Engineer, Portfolio, Node.js, React, MongoDB, AI Developer">
-  <meta name="author" content="Tanuj Darokar">
+  <title>Tanuj Darokar — Flutter &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Tanuj Darokar — Flutter &amp; Full-Stack Developer, Web Developer Intern at Zidio Development. 6+ Flutter apps shipped, 400+ DSA problems solved in C++.">
   <meta name="theme-color" content="#07080A">
-  <meta name="color-scheme" content="dark">
 
-  <!-- Open Graph / Facebook -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://tanujdarokar.github.io/">
-  <meta property="og:title" content="Tanuj Darokar // TD/OS v1.0.26 — Software Engineer">
-  <meta property="og:description" content="Developer operating system & portfolio of Tanuj Darokar. Flutter, React, Node.js, MongoDB & AI Systems.">
-  <meta property="og:image" content="assets/professional_photo.jpeg">
+  <meta property="og:title" content="Tanuj Darokar — Flutter &amp; Full-Stack Developer">
+  <meta property="og:description" content="I ship mobile and web products end to end: Flutter apps, Node.js APIs, MongoDB and AI integrations. Open to fresher SDE, Flutter and full-stack roles.">
+  <meta property="og:url" content="https://example.com/"> <!-- TODO: Replace with deployed GitHub Pages URL -->
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://tanujdarokar.github.io/">
-  <meta property="twitter:title" content="Tanuj Darokar // TD/OS v1.0.26 — Software Engineer">
-  <meta property="twitter:description" content="Flutter & Full-Stack Developer building real-time & AI-powered applications.">
-  <meta property="twitter:image" content="assets/professional_photo.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tanuj Darokar — Flutter &amp; Full-Stack Developer">
+  <meta name="twitter:description" content="I ship mobile and web products end to end: Flutter apps, Node.js APIs, MongoDB and AI integrations.">
 
-  <!-- Fonts -->
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tanuj Darokar",
+    "jobTitle": "Flutter & Full-Stack Developer",
+    "email": "mailto:tanujdarokar777@gmail.com",
+    "telephone": "+91-8602406106",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pandhurna",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Parul University"
+    },
+    "sameAs": [
+      "https://github.com/placeholder-username",
+      "https://linkedin.com/in/placeholder-profile",
+      "https://leetcode.com/u/Tanuj_Darokar/"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Accessibility Skip Link -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Ambient Overlays -->
-  <div class="scanlines" aria-hidden="true"></div>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
-
-  <!-- Scroll Progress Indicator -->
-  <div id="scroll-progress" aria-hidden="true"></div>
-
   <!-- Boot-Screen Preloader -->
-  <div id="boot-screen" class="boot-screen" role="dialog" aria-label="System Boot Sequence">
-    <div class="boot-box">
-      <div class="boot-header">
-        <div class="boot-controls">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-        </div>
-        <span class="boot-title">TD/OS_v1.0.26 // KERNEL_BOOT</span>
+  <div id="boot-screen" class="boot-screen" role="dialog" aria-modal="true" aria-label="Portfolio boot sequence">
+    <div class="boot-panel">
+      <div class="boot-bar-top">
+        <span class="boot-label">TD//DEV :: BOOT_SEQ</span>
+        <span class="boot-skip">PRESS ANY KEY OR CLICK TO SKIP</span>
       </div>
-      <div class="boot-body" id="boot-terminal">
-        <div class="boot-line">[0.0010] BIOS REVISION 2.4.0 INITIALIZED</div>
-        <div class="boot-line">[0.0140] CHECKING HARDWARE MEMORY... 350+ DSA ALLOCATED</div>
-        <div class="boot-line">[0.0420] MOUNTING CORE MODULES: FLUTTER, REACT, NODE, MONGODB... OK</div>
-        <div class="boot-line">[0.0890] INITIALIZING AI ENGINES: GEMINI, GROQ, SENTENCE-TRANSFORMERS... OK</div>
-        <div class="boot-line">[0.1450] CONNECTING IST NETWORK INTERFACE (PANDHURNA/IN)... OK</div>
-        <div class="boot-line highlighted">[0.2100] STARTING TD/OS GRAPHICAL INTERFACE...</div>
+      <div class="boot-log" id="boot-log">
+        <p>[0.00] Initializing Tanuj Darokar portfolio...</p>
+        <p>[0.42] Loading Flutter, Node.js, MongoDB &amp; AI modules...</p>
+        <p>[1.10] Syncing IST telemetry &amp; case files...</p>
+        <p class="boot-ready">[1.85] System ready.</p>
       </div>
-      <div class="boot-progress-wrap">
-        <div class="boot-progress-bar" id="boot-bar"></div>
-      </div>
-      <div class="boot-footer">
-        <span>PRESS ANY KEY / TAP TO SKIP BOOT</span>
-        <span class="pulse-text">INITIALIZING...</span>
+      <div class="boot-progress-track" aria-hidden="true">
+        <div class="boot-progress-fill" id="boot-progress-fill"></div>
       </div>
     </div>
   </div>
 
   <!-- Sticky Navbar -->
-  <header class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-logo" id="nav-logo" aria-label="TD/OS Logo">
-        <span class="logo-prefix">TD</span><span class="logo-slash">//</span><span class="logo-suffix">DEV</span>
-        <span class="logo-badge">v1.0</span>
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" id="nav-logo" aria-label="Tanuj Darokar home">
+        <span>TD</span><span class="logo-accent">//</span><span>DEV</span>
       </a>
 
-      <div class="nav-status-chip">
-        <span class="pulse-dot green"></span>
-        <span class="status-text">SYS_ONLINE // IST</span>
-      </div>
-
-      <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
-        <ul class="nav-list">
-          <li><a href="#about" class="nav-link"><span class="nav-num">01.</span>Profile</a></li>
-          <li><a href="#skills" class="nav-link"><span class="nav-num">02.</span>Tech Skills</a></li>
-          <li><a href="#projects" class="nav-link"><span class="nav-num">03.</span>Projects</a></li>
-          <li><a href="#experience" class="nav-link"><span class="nav-num">04.</span>Educations</a></li>
-          <li><a href="#certs" class="nav-link"><span class="nav-num">05.</span>Certifications</a></li>
-          <li><a href="#contact" class="nav-link"><span class="nav-num">06.</span>CONTACT</a></li>
-        </ul>
+      <nav class="nav-links" id="nav-menu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#certs" class="nav-link">Certs</a>
+        <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
-      <div class="nav-actions">
-        <button class="shell-trigger-btn" id="nav-shell-btn" aria-label="Open CLI Terminal Shell">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-5-6-5M12 19h8"/></svg>
-          <span>CLI</span>
-        </button>
-
-        <a href="#contact" class="nav-cta-btn">
-          <span>CONNECT</span>
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-        </a>
-
-        <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
-          <span class="ham-bar"></span>
-          <span class="ham-bar"></span>
-          <span class="ham-bar"></span>
+      <div class="nav-right">
+        <a href="assets/resumes/Tanuj_Darokar_Flutter.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="nav-resume-btn">Resume</a>
+        <button type="button" class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
         </button>
       </div>
     </div>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
   </header>
 
-  <!-- Main Content Area -->
   <main id="main-content">
-
-    <!-- HERO SECTION -->
-    <section id="hero" class="hero-section">
-      <div class="hero-container">
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
         <div class="hero-left">
-          <div class="hero-status-pill">
-            <span class="pulse-dot green"></span>
-            <span class="pill-text">STATUS: ACTIVE · Pandhurna, IN (Open to Relocation)</span>
-          </div>
-
-          <h1 class="hero-title" data-text="Tanuj Darokar">
-            <span class="title-glitch">Tanuj Darokar</span>
-          </h1>
-
-          <div class="hero-tagline-wrap">
-            <span class="prompt-symbol">&gt;&gt;</span>
-            <span class="typewriter-text" id="typewriter"></span>
-            <span class="cursor-blink">_</span>
-          </div>
-
-          <p class="hero-subline">
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-sep">•</span>
-            <span class="tech-tag">React</span>
-            <span class="tech-sep">•</span>
-            <span class="tech-tag">Node.js</span>
-            <span class="tech-sep">•</span>
-            <span class="tech-tag">MongoDB</span>
-            <span class="tech-sep">•</span>
-            <span class="tech-tag">AI APIs</span>
+          <div class="chip status-chip">STATUS: ACTIVE · Pandhurna, IN · Interning</div>
+          <h1 class="hero-title" id="hero-title">Tanuj<br>Darokar</h1>
+          <p class="hero-typewriter" aria-live="polite">
+            <span class="tw-prefix">&gt; </span><span id="typewriter-text">Flutter &amp; Full-Stack Developer</span><span class="tw-cursor" aria-hidden="true">_</span>
           </p>
-
-          <p class="hero-desc">
-            Final-year Computer Science Engineering student building real-time safety systems, intelligent AI platforms, and high-performance web/mobile products. Backed by <strong>350+ DSA problems</strong> solved in C++.
+          <p class="hero-desc" id="hero-tagline">
+            I ship mobile and web products end to end: Flutter apps, Node.js APIs, MongoDB and AI integrations. Open to fresher SDE, Flutter and full-stack roles.
           </p>
-
-          <div class="hero-cta-group">
-            <a href="#projects" class="btn btn-primary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-              <span>Projects</span>
-            </a>
-            <a href="#contact" class="btn btn-secondary">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              <span>INITIATE CONTACT</span>
-            </a>
-            <button class="btn btn-ghost" id="hero-shell-trigger">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 17l6-5-6-5M12 19h8"/></svg>
-              <span>OPEN SHELL [~]</span>
-            </button>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact</a>
           </div>
-
-          <div class="hero-relocation-note">
-            <span class="comment-prefix">//</span>
-            <span>Seeking Fresher SDE / Flutter / Full-Stack Engineer roles. Open to relocation.</span>
+          <div class="role-switcher" role="group" aria-label="View portfolio as role">
+            <span class="role-label">VIEW AS:</span>
+            <button type="button" class="chip role-chip active" data-role="flutter" aria-pressed="true">Flutter / Mobile</button>
+            <button type="button" class="chip role-chip" data-role="web" aria-pressed="false">Full-Stack / Web</button>
+            <button type="button" class="chip role-chip" data-role="sde" aria-pressed="false">SDE / Backend</button>
           </div>
         </div>
 
         <div class="hero-right">
-          <div class="hud-panel">
-            <div class="hud-header">
-              <div class="hud-title">
-                <span class="hud-dot"></span>
-                <span>BUILD GRID // ONLINE</span>
-              </div>
-              <div class="hud-clock" id="hero-clock">00:00:00 IST</div>
+          <div class="card build-grid-card">
+            <div class="build-grid-header">
+              <span>BUILD GRID // ONLINE</span>
+              <time id="ist-clock" aria-label="Current India Standard Time">--:--:-- IST</time>
             </div>
+            <div class="build-grid-canvas">
+              <svg viewBox="0 0 440 300" class="network-svg" role="img" aria-label="Architecture diagram connecting TD to Flutter, Node.js, MongoDB, and AI APIs">
+                <!-- Connector lines -->
+                <line class="net-line" x1="220" y1="150" x2="96" y2="66" />
+                <line class="net-line" x1="220" y1="150" x2="344" y2="66" />
+                <line class="net-line" x1="220" y1="150" x2="96" y2="234" />
+                <line class="net-line" x1="220" y1="150" x2="344" y2="234" />
 
-            <div class="hud-canvas-wrap">
-              <canvas id="hero-canvas" width="400" height="280" aria-label="Interactive Node Network Canvas"></canvas>
-              <div class="hud-overlay-badge top-right">FLUTTER 3.x · NODE 20</div>
-              <div class="hud-overlay-badge bottom-left">PING: 14ms · MATRIX: OK</div>
-            </div>
+                <!-- Outer Nodes -->
+                <g class="net-node" transform="translate(96, 66)">
+                  <rect x="-54" y="-20" width="108" height="40" rx="8" />
+                  <text x="0" y="5" text-anchor="middle">Flutter</text>
+                </g>
+                <g class="net-node" transform="translate(344, 66)">
+                  <rect x="-54" y="-20" width="108" height="40" rx="8" />
+                  <text x="0" y="5" text-anchor="middle">Node.js</text>
+                </g>
+                <g class="net-node" transform="translate(96, 234)">
+                  <rect x="-54" y="-20" width="108" height="40" rx="8" />
+                  <text x="0" y="5" text-anchor="middle">MongoDB</text>
+                </g>
+                <g class="net-node" transform="translate(344, 234)">
+                  <rect x="-54" y="-20" width="108" height="40" rx="8" />
+                  <text x="0" y="5" text-anchor="middle">AI APIs</text>
+                </g>
 
-            <div class="hud-footer-metrics">
-              <div class="hud-metric">
-                <span class="m-label">SYS_LOAD</span>
-                <span class="m-val cyan">NOMINAL</span>
-              </div>
-              <div class="hud-metric">
-                <span class="m-label">DSA_SOLVED</span>
-                <span class="m-val amber">400+</span>
-              </div>
-              <div class="hud-metric">
-                <span class="m-label">GRADUATION</span>
-                <span class="m-val green">JUNE 2027</span>
-              </div>
+                <!-- Center Hub -->
+                <g class="net-hub" transform="translate(220, 150)">
+                  <circle class="net-pulse" cx="0" cy="0" r="38" />
+                  <circle class="net-core" cx="0" cy="0" r="32" />
+                  <text x="0" y="6" text-anchor="middle">TD</text>
+                </g>
+              </svg>
             </div>
           </div>
         </div>
       </div>
-
-      <a href="#about" class="hero-scroll-indicator" aria-label="Scroll to Dossier Section">
-        <span class="scroll-text">SCROLL_DOWN</span>
-        <svg class="scroll-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
-      </a>
     </section>
 
-    <!-- SECTION 01: DOSSIER (ABOUT) -->
-    <section id="about" class="section dossier-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">01 //</span>
-            <span class="tag-label">Profile</span>
-          </div>
-          <h2 class="section-title">Developer File & Profile</h2>
-          <div class="dossier-chips">
-<!--            <span class="chip">FILE NO. TD-0001</span>-->
-            <span class="chip green">CLEARANCE: PUBLIC</span>
-            <span class="chip amber">STATUS: OPEN TO WORK</span>
-          </div>
+    <!-- Stats Band -->
+    <section class="stats-band" aria-label="Key metrics">
+      <div class="container stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-value" data-target="400" data-suffix="+">400+</div>
+          <div class="stat-caption">DSA PROBLEMS · C++</div>
         </div>
+        <div class="stat-item reveal">
+          <div class="stat-value" data-target="6" data-suffix="+">6+</div>
+          <div class="stat-caption">FLUTTER APPS SHIPPED</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-value" data-target="3" data-suffix="">3</div>
+          <div class="stat-caption">AI-POWERED APPS</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-value" data-target="1" data-suffix="">1</div>
+          <div class="stat-caption">ON-SITE HACKATHON · GOOGLE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // Dossier -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <p class="section-label">01 // Dossier</p>
+        <h2 class="section-title" id="about-title">Developer file</h2>
 
         <div class="dossier-grid reveal">
-          <div class="dossier-photo-col">
-            <div class="photo-frame-hud">
-              <div class="frame-corner tl"></div>
-              <div class="frame-corner tr"></div>
-              <div class="frame-corner bl"></div>
-              <div class="frame-corner br"></div>
-              <img src="assets/professional_photo.jpeg" alt="Tanuj Darokar Portrait" class="dossier-img" width="400" height="500" loading="lazy">
-              <div class="photo-hud-caption">
-                <span class="caption-id">ID // TANUJ DAROKAR</span>
-                <span class="caption-loc">PARUL UNIV // CSE 2027</span>
-              </div>
+          <div class="card portrait-card" aria-label="Developer portrait placeholder">
+            <span class="bracket tl" aria-hidden="true"></span>
+            <span class="bracket tr" aria-hidden="true"></span>
+            <span class="bracket bl" aria-hidden="true"></span>
+            <span class="bracket br" aria-hidden="true"></span>
+            <div class="portrait-placeholder" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="96" height="96" class="portrait-icon">
+                <circle cx="60" cy="42" r="22" />
+                <path d="M22 104c0-21 17-34 38-34s38 13 38 34" />
+              </svg>
             </div>
+            <span class="portrait-caption">ID // TANUJ</span>
           </div>
 
-          <div class="dossier-info-col">
-            <div class="specs-table">
-              <div class="spec-row">
-                <span class="spec-key">SUBJECT:</span>
-                <span class="spec-val highlight">Tanuj Darokar</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">DESIGNATION:</span>
-                <span class="spec-val">Flutter & Full-Stack Developer | Software Engineer</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">BASE OF OPS:</span>
-                <span class="spec-val">Pandhurna, Madhya Pradesh (Open to relocation across India)</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">EDUCATION:</span>
-                <span class="spec-val">B.Tech CSE (Core), Parul University, Vadodara (2023 – Expected June 2027, 7th Sem) · CGPA 6.69 / 10</span>
-              </div>
-              <div class="spec-row">
-                <span class="spec-key">TARGET ROLES:</span>
-                <span class="spec-val green">Fresher SDE / Flutter Engineer / Full-Stack Developer</span>
-              </div>
+          <div class="dossier-table">
+            <div class="kv-row">
+              <span class="kv-key">Subject</span>
+              <span class="kv-val">Tanuj Darokar</span>
             </div>
-
-            <div class="dossier-bio">
-              <p>
-                I am a final-year Computer Science student who prioritizes shipping working products over tutorials. My engineering workflow spans the complete stack—from Dart & React state management on the client to modular Node.js REST APIs, MongoDB schema design, and Gemini/Groq AI integration.
-              </p>
-              <p>
-                Having solved <strong>400+ Data Structures & Algorithms problems</strong> in C++, I bring algorithmic rigour to production problems—whether optimizing database index performance or dispatching real-time SOS alerts in under 10 seconds.
-              </p>
+            <div class="kv-row">
+              <span class="kv-key">Role</span>
+              <span class="kv-val">Flutter &amp; Full-Stack Developer | Software Engineer</span>
             </div>
-          </div>
-        </div>
-
-        <!-- Stats Band with Animated Counters -->
-        <div class="stats-band reveal" id="stats-band">
-          <div class="stat-card">
-            <div class="stat-num-wrap">
-              <span class="stat-counter" data-target="400" data-suffix="+">0</span>
+            <div class="kv-row">
+              <span class="kv-key">Base</span>
+              <span class="kv-val">Pandhurna, Madhya Pradesh (open to relocation)</span>
             </div>
-            <span class="stat-label">DSA PROBLEMS SOLVED (C++)</span>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-num-wrap">
-              <span class="stat-counter" data-target="6" data-suffix="">0</span>
+            <div class="kv-row">
+              <span class="kv-key">Education</span>
+              <span class="kv-val">B.Tech CSE (Core), Parul University · 2023 – June 2027 · CGPA 6.68/10</span>
             </div>
-            <span class="stat-label">FLAGSHIP PRODUCTS SHIPPED</span>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-num-wrap">
-              <span class="stat-counter" data-target="4" data-suffix="">0</span>
+            <div class="kv-row">
+              <span class="kv-key">Coursework</span>
+              <span class="kv-val">DSA, OOP, DBMS, Operating Systems, MEAN Stack, Mobile App Development</span>
             </div>
-            <span class="stat-label">AI APPS DEVELOPED</span>
-          </div>
-
-          <div class="stat-card">
-            <div class="stat-num-wrap">
-              <span class="stat-counter" data-target="1" data-suffix=" (FINALIST)">0</span>
+            <div class="kv-row">
+              <span class="kv-key">Target</span>
+              <span class="kv-val">Fresher SDE / Flutter / Full-Stack roles</span>
             </div>
-            <span class="stat-label">GOOGLE OFFICE HACKATHON</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 02: CAPABILITY MATRIX (SKILLS) -->
-    <section id="skills" class="section capability-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">02 //</span>
-            <span class="tag-label">Technical Skills</span>
-          </div>
-          <h2 class="section-title">Technical Skills & Architecture</h2>
-          <p class="section-lead">Systematic categorization of tools, frameworks, and languages employed across production systems.</p>
-        </div>
+    <!-- 02 // Experience log -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <p class="section-label">02 // Experience log</p>
+        <h2 class="section-title" id="experience-title">Where I'm working now</h2>
 
-        <div class="matrix-grid reveal" id="matrix-grid">
-          <!-- Rendered dynamically by script.js -->
-        </div>
-
-        <!-- Marquee Row -->
-        <div class="marquee-wrap reveal" aria-hidden="true">
-          <div class="marquee-track">
-            <span class="marquee-item">FLUTTER</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">REACT.JS</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">NODE.JS</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">EXPRESS</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">MONGODB</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">C++</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">DART</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">PYTHON</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">GEMINI API</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">GROQ API</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">FIREBASE</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">REST API</span><span class="marquee-sep">•</span>
-            <!-- Duplicate for infinite scroll loop -->
-            <span class="marquee-item">FLUTTER</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">REACT.JS</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">NODE.JS</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">EXPRESS</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">MONGODB</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">C++</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">DART</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">PYTHON</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">GEMINI API</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">GROQ API</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">FIREBASE</span><span class="marquee-sep">•</span>
-            <span class="marquee-item">REST API</span><span class="marquee-sep">•</span>
+        <article class="card experience-card reveal">
+          <div class="exp-meta">
+            <span class="chip status-chip">ACTIVE</span>
+            <p class="exp-dates">Oct 2026 – Present</p>
+            <p class="exp-dates">Expected Jan 2027</p>
           </div>
-        </div>
+          <div class="exp-body">
+            <h3 class="exp-role">Web Developer Intern</h3>
+            <p class="exp-company">Zidio Development · Bengaluru, India (Remote)</p>
+            <ul class="exp-bullets">
+              <li>Built and maintained REST API endpoints and CRUD operations in Node.js and Express.js with MongoDB.</li>
+              <li>Debugged React.js components and backend services through team code reviews.</li>
+            </ul>
+            <p class="exp-log-path">/var/log/zidio_intern.log</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- SECTION 03: CASE FILES (PROJECTS) -->
-    <section id="projects" class="section case-files-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">03 //</span>
-            <span class="tag-label">Projects</span>
-          </div>
-          <h2 class="section-title">Production Builds & Projects</h2>
-          <p class="section-lead">Each application engineered end-to-end, from architectural blueprint to deployed build.</p>
-        </div>
-
-        <!-- Filter Controls -->
-        <div class="filter-bar reveal" id="filter-bar" role="group" aria-label="Filter Case Files">
-          <button class="filter-btn active" data-filter="all" aria-pressed="true">
-            ALL <span class="filter-count" id="count-all">6/6</span>
-          </button>
-          <button class="filter-btn" data-filter="mobile" aria-pressed="false">
-            MOBILE <span class="filter-count" id="count-mobile">4</span>
-          </button>
-          <button class="filter-btn" data-filter="ai" aria-pressed="false">
-            AI PLATFORMS <span class="filter-count" id="count-ai">3</span>
-          </button>
-          <button class="filter-btn" data-filter="fullstack" aria-pressed="false">
-            FULL-STACK <span class="filter-count" id="count-fullstack">2</span>
-          </button>
-        </div>
-
-        <!-- Projects Grid -->
-        <div class="projects-grid reveal" id="projects-grid">
-          <!-- Populated dynamically by script.js -->
-        </div>
-
-        <!-- Live Builds & Repositories Strip -->
-        <div class="live-strip reveal">
-          <div class="live-strip-header">
-            <div class="strip-title">
-              <span class="pulse-dot green"></span>
-              <span>LIVE DEPLOYMENTS & ADDITIONAL REPOSITORIES</span>
-            </div>
-            <span class="strip-meta">HOSTED ON GITHUB PAGES & VERCEL</span>
-          </div>
-
-          <div class="live-builds-grid">
-            <a href="https://tanujdarokar.github.io/hostinng__web_app/" target="_blank" rel="noopener" class="live-card">
-              <div class="live-card-top">
-                <span class="live-badge">LIVE APP</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </div>
-              <strong class="live-name">Hostinng APK Hub ↗</strong>
-              <span class="live-desc">Personal mobile APK distribution and deployment web hub.</span>
-            </a>
-
-            <a href="https://tanujdarokar.github.io/smart_management_web/" target="_blank" rel="noopener" class="live-card">
-              <div class="live-card-top">
-                <span class="live-badge">LIVE APP</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </div>
-              <strong class="live-name">Smart Management Web ↗</strong>
-              <span class="live-desc">Interactive administrative dashboard and management portal.</span>
-            </a>
-          </div>
-
-          <div class="repos-headline">MINI EXPERIMENTS & CLONES (GITHUB)</div>
-          <div class="repo-chips-grid" id="repo-chips-grid">
-            <!-- Dynamically populated repo chips -->
-          </div>
-        </div>
+    <!-- 03 // Capability matrix -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-label">03 // Capability matrix</p>
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <div class="skills-grid" id="skills-grid"></div>
       </div>
     </section>
 
-    <!-- SECTION 04: INCIDENT TIMELINE (EXPERIENCE & LEARNING LOG) -->
-    <section id="experience" class="section timeline-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">04 //</span>
-            <span class="tag-label">Educations</span>
-          </div>
-          <h2 class="section-title">Education & Milestones Log</h2>
-          <p class="section-lead">Chronological system log of academic engineering, hackathons, and certifications.</p>
+    <!-- 04 // Case files -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="section-label">04 // Case files</p>
+        <h2 class="section-title projects-title" id="projects-title">Projects</h2>
+
+        <div class="project-filters" id="project-filters" role="group" aria-label="Filter projects by category">
+          <button type="button" class="chip filter-chip active" data-filter="all" aria-pressed="true">All · 9</button>
+          <button type="button" class="chip filter-chip" data-filter="mobile" aria-pressed="false">Mobile</button>
+          <button type="button" class="chip filter-chip" data-filter="ai" aria-pressed="false">AI</button>
+          <button type="button" class="chip filter-chip" data-filter="full-stack" aria-pressed="false">Full-stack</button>
+          <button type="button" class="chip filter-chip" data-filter="web" aria-pressed="false">Web</button>
         </div>
 
-        <div class="timeline-wrap reveal" id="timeline-wrap">
-          <!-- Populated dynamically by script.js -->
-        </div>
+        <div class="projects-grid" id="projects-grid"></div>
       </div>
     </section>
 
-    <!-- SECTION 05: SCOREBOARD (HACKATHONS & ACHIEVEMENTS) -->
-    <section id="scoreboard" class="section scoreboard-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">05 //</span>
-            <span class="tag-label">SCOREBOARD</span>
-          </div>
-          <h2 class="section-title">Competitive & Hackathon Track Record</h2>
-        </div>
+    <!-- 05 // Credentials & scoreboard -->
+    <section class="section" id="certs" aria-labelledby="certs-title">
+      <div class="container">
+        <p class="section-label">05 // Credentials &amp; scoreboard</p>
+        <h2 class="section-title" id="certs-title">Certifications and events</h2>
 
-        <div class="scoreboard-table-wrap reveal">
-          <div class="table-bar">
-            <span class="table-bar-title">SYSTEM_SCOREBOARD // SYNCED</span>
-            <span class="table-bar-status"><span class="pulse-dot green"></span>ONLINE</span>
-          </div>
-          <table class="scoreboard-table">
-            <thead>
-              <tr>
-                <th scope="col">POS</th>
-                <th scope="col">RESULT</th>
-                <th scope="col">EVENT</th>
-                <th scope="col">VENUE</th>
-                <th scope="col">YEAR</th>
-              </tr>
-            </thead>
-            <tbody id="scoreboard-body">
-              <!-- Rendered by JS data array -->
-            </tbody>
-          </table>
-        </div>
+        <div class="certs-grid" id="certs-grid"></div>
       </div>
     </section>
 
-    <!-- SECTION 06: CREDENTIALS (CERTIFICATIONS) -->
-    <section id="certs" class="section certs-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">06 //</span>
-            <span class="tag-label">Certification</span>
-          </div>
-          <h2 class="section-title">Verified Certifications</h2>
-        </div>
-
-        <div class="certs-grid reveal" id="certs-grid">
-          <!-- Populated dynamically by script.js -->
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 07: SECURE CHANNEL (CONTACT) -->
-    <section id="contact" class="section contact-section">
-      <div class="section-container">
-        <div class="section-header reveal">
-          <div class="section-tag">
-            <span class="tag-index">07 //</span>
-            <span class="tag-label">SECURE CHANNEL</span>
-          </div>
-          <h2 class="section-title">Initiate Communication</h2>
-          <p class="section-lead">Send a direct dispatch or schedule a interview call.</p>
-        </div>
+    <!-- 06 // Secure channel -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="section-label">06 // Secure channel</p>
+        <h2 class="section-title" id="contact-title">Get in touch</h2>
 
         <div class="contact-grid reveal">
-          <!-- Terminal Window UI -->
-          <div class="contact-terminal">
-            <div class="term-window-header">
-              <div class="term-controls">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-              </div>
-              <span class="term-window-title">tanuj@dev:~$ ./contact --list</span>
+          <div class="card terminal-card">
+            <div class="terminal-titlebar" aria-hidden="true">
+              <span class="t-dot t-red"></span>
+              <span class="t-dot t-amber"></span>
+              <span class="t-dot t-green"></span>
             </div>
-
-            <div class="term-window-body">
-              <div class="term-out-line">
-                <span class="prompt">tanuj@dev:~$</span> cat ./contact_methods.json
-              </div>
-
-              <div class="term-json-block">
-                <div class="json-line">
-                  <span class="j-key">"email"</span>: <span class="j-val">"tanujdarokar777@gmail.com"</span>
-                  <button class="copy-btn" id="copy-email-btn" aria-label="Copy Email to Clipboard">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                    <span>COPY</span>
-                  </button>
+            <div class="terminal-body">
+              <p class="term-command" id="contact-term-cmd">tanuj@dev:~$ ./contact --list</p>
+              <div class="term-lines">
+                <div class="term-line">
+                  <span class="term-key">email</span>
+                  <span class="term-val-wrap">
+                    <a href="mailto:tanujdarokar777@gmail.com" class="term-link">tanujdarokar777@gmail.com</a>
+                    <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address tanujdarokar777@gmail.com">Copy</button>
+                  </span>
                 </div>
-
-                <div class="json-line">
-                  <span class="j-key">"phone"</span>: <span class="j-val">"+91 86024 06106"</span>
+                <div class="term-line">
+                  <span class="term-key">phone</span>
+                  <a href="tel:+918602406106" class="term-link">+91-8602406106</a>
                 </div>
-
-                <div class="json-line">
-                  <span class="j-key">"location"</span>: <span class="j-val">"Pandhurna, MP, India"</span>
+                <div class="term-line">
+                  <span class="term-key">github</span>
+                  <!-- TODO: Replace placeholder GitHub URL with your actual profile URL -->
+                  <a href="https://github.com/placeholder-username" target="_blank" rel="noopener noreferrer" class="term-link">github.com/placeholder-username</a>
                 </div>
-
-                <div class="json-line">
-                  <span class="j-key">"relocation"</span>: <span class="j-val">true</span>
+                <div class="term-line">
+                  <span class="term-key">linkedin</span>
+                  <!-- TODO: Replace placeholder LinkedIn URL with your actual profile URL -->
+                  <a href="https://linkedin.com/in/placeholder-profile" target="_blank" rel="noopener noreferrer" class="term-link">linkedin.com/in/placeholder-profile</a>
                 </div>
-
-                <div class="json-line">
-                  <span class="j-key">"github"</span>: <a href="https://github.com/tanujdarokar" target="_blank" rel="noopener" class="j-link">"github.com/tanujdarokar" ↗</a>
+                <div class="term-line">
+                  <span class="term-key">leetcode</span>
+                  <!-- TODO: Verify LeetCode profile URL -->
+                  <a href="https://leetcode.com/u/Tanuj_Darokar/" target="_blank" rel="noopener noreferrer" class="term-link">Tanuj_Darokar</a>
                 </div>
-
-                <div class="json-line">
-                  <span class="j-key">"linkedin"</span>: <a href="https://linkedin.com/in/tanuj-darokar-626292288" target="_blank" rel="noopener" class="j-link">"linkedin.com/in/tanuj-darokar" ↗</a>
+                <div class="term-line">
+                  <span class="term-key">base</span>
+                  <span class="term-text">Pandhurna, MP, India</span>
                 </div>
-              </div>
-
-              <div class="term-out-line mt-12">
-                <span class="prompt">tanuj@dev:~$</span> <span class="green-text">STATUS 200 OK — Ready for SDE & Flutter opportunities.</span>
               </div>
             </div>
           </div>
 
-          <!-- Direct Form UI -->
-          <div class="contact-form-card">
-            <h3 class="form-title">// DIRECT MESSAGE FORM</h3>
-            <form id="contact-form" class="contact-form" action="mailto:tanujdarokar777@gmail.com" method="post" enctype="text/plain">
+          <div class="card form-card">
+            <p class="form-label-head">SEND A MESSAGE</p>
+            <form id="contact-form" novalidate>
               <div class="form-group">
-                <label for="form-name" class="form-label">SENDER_NAME *</label>
-                <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Alex Vance (Recruiter / Lead)" required>
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" required placeholder="Your name">
               </div>
-
               <div class="form-group">
-                <label for="form-email" class="form-label">SENDER_EMAIL *</label>
-                <input type="email" id="form-email" name="email" class="form-input" placeholder="e.g. alex@company.com" required>
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" autocomplete="email" required placeholder="you@example.com">
               </div>
-
               <div class="form-group">
-                <label for="form-message" class="form-label">MESSAGE_BODY *</label>
-                <textarea id="form-message" name="message" rows="4" class="form-input form-textarea" placeholder="State your request, opportunity details, or interview invite..." required></textarea>
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Tell me about the role or project..."></textarea>
               </div>
-
-              <button type="submit" class="btn btn-primary form-submit-btn">
-                <span>DISPATCH MESSAGE</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              <button type="submit" class="btn btn-primary btn-full">Send</button>
             </form>
           </div>
         </div>
@@ -601,80 +382,70 @@
   </main>
 
   <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-left">
-        <span>© 2026 Tanuj Darokar // Engineered with HTML, CSS, JS</span>
-      </div>
-
-      <div class="footer-center">
-        <button class="shell-hint-btn" id="footer-shell-btn">
-          <span>press <kbd>~</kbd> for interactive shell</span>
-        </button>
-      </div>
-
-      <div class="footer-right">
-        <!-- Easter Egg Flag Widget -->
-        <button class="flag-widget-btn" id="flag-widget" aria-label="Easter Egg Flags Counter">
-          <span class="flag-icon">🚩</span>
-          <span class="flag-label">FLAGS</span>
-          <span class="flag-count" id="flag-count">0</span><span class="flag-total">/6</span>
-        </button>
-      </div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Tanuj Darokar</span>
+      <button type="button" class="footer-shell-trigger" id="footer-shell-btn">press ~ for shell</button>
+      <span id="flags-counter" aria-live="polite">FLAGS 0/6</span>
     </div>
   </footer>
 
-  <!-- Project Case Report Modal -->
+  <!-- Project Report Modal -->
   <div id="project-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
-    <div class="modal-window">
-      <div class="modal-header">
-        <div class="modal-title-wrap">
-          <span class="modal-case-num" id="modal-case-num">CASE-001</span>
-          <h3 class="modal-title" id="modal-title">Project Title</h3>
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-head">
+        <div>
+          <p class="modal-case-id" id="modal-case-id"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
         </div>
-        <button class="modal-close-btn" id="modal-close" aria-label="Close Case Report Modal">&times;</button>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close report modal">&times;</button>
       </div>
-
-      <div class="modal-body" id="modal-body">
-        <!-- Rendered by JS -->
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Problem</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Solution</h4>
+          <p id="modal-solution"></p>
+        </div>
+        <div class="modal-section">
+          <h4>Stack</h4>
+          <div class="chip-list" id="modal-stack"></div>
+        </div>
+        <div class="modal-section">
+          <h4>Outcome</h4>
+          <p id="modal-outcome"></p>
+        </div>
       </div>
-
-      <div class="modal-footer" id="modal-footer">
-        <!-- Action links rendered by JS -->
+      <div class="modal-foot">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="modal-github-link">GitHub</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modal-demo-link">Live Demo</a>
       </div>
     </div>
   </div>
 
-  <!-- Terminal Shell Modal Overlay -->
-  <div id="terminal-overlay" class="terminal-overlay" role="dialog" aria-modal="true" aria-label="TD/OS Command Terminal Shell" hidden>
-    <div class="terminal-overlay-window">
-      <div class="term-window-header">
-        <div class="term-controls">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-        </div>
-        <span class="term-window-title">td-os@guest:~$ CLI_SHELL_v1.0</span>
-        <button class="terminal-close-btn" id="term-close-btn" aria-label="Close Terminal Shell">&times;</button>
+  <!-- Hidden Terminal Shell Overlay -->
+  <div id="shell-overlay" class="shell-backdrop" role="dialog" aria-modal="true" aria-label="Interactive portfolio shell" hidden>
+    <div class="shell-panel">
+      <div class="terminal-titlebar">
+        <span class="t-dot t-red"></span>
+        <span class="t-dot t-amber"></span>
+        <span class="t-dot t-green"></span>
+        <span class="shell-title">tanuj@dev: ~ (interactive shell)</span>
+        <button type="button" class="shell-close" id="shell-close-btn" aria-label="Close terminal shell">&times;</button>
       </div>
-
-      <div class="terminal-screen" id="term-screen">
-        <div class="term-line welcome">Welcome to TD/OS Interactive Command Shell v1.0.26.</div>
-        <div class="term-line">Type <span class="cyan-text">help</span> to view available system commands.</div>
-        <div class="term-line">---------------------------------------------------------</div>
-      </div>
-
-      <div class="terminal-input-row">
-        <span class="term-prompt-text">td-os@guest:~$</span>
-        <input type="text" id="term-input" class="term-input-field" autocomplete="off" spellcheck="false" aria-label="Terminal Command Input">
-      </div>
+      <div class="shell-output" id="shell-output" aria-live="polite"></div>
+      <form class="shell-input-row" id="shell-form">
+        <label for="shell-input" class="shell-prompt">tanuj@dev:~$ </label>
+        <input type="text" id="shell-input" autocomplete="off" spellcheck="false" aria-label="Shell command input">
+      </form>
     </div>
   </div>
 
-  <!-- Toast Notification Container -->
-  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <!-- Toast Stack -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
-  <!-- JavaScript Script -->
   <script src="script.js"></script>
 </body>
 </html>
