@@ -30,11 +30,7 @@ All dynamic sections are driven by data arrays at the top of `script.js`:
   - `assets/resumes/Tanuj_Darokar_Flutter.pdf`
   - `assets/resumes/Tanuj_Darokar_Web.pdf`
   - `assets/resumes/Tanuj_Darokar_SDE.pdf`
-- **Portrait Image**: In `index.html`, inside `#about .portrait-card`, replace the `<div class="portrait-placeholder">...</div>` block with:
-  ```html
-  <img src="assets/professional_photo.jpeg" alt="Tanuj Darokar" width="320" height="380">
-  ```
-  and add `.portrait-card img { width: 100%; height: 100%; object-fit: cover; border-radius: 6px; }` in `styles.css`.
+- **Portrait Image**: `index.html` renders `assets/professional_photo.jpeg` inside `#about .portrait-card`. Replace that file or update the `src` path in `index.html` to swap your photo.
 
 ## Deploying to GitHub Pages
 
